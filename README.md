@@ -32,3 +32,23 @@ Metro area
 Month
 CPI level
 Computed inflation rate
+
+## Methodology
+Steps:
+1. Clean and reshape raw CPI and minimum wage data
+2. Construct a metro-by-time panel dataset
+3. Identify the first minimum wage increase for each state
+4. Create event time indicators relative to the treatment year
+5. Estimate regressions
+
+## Tools and Libraries
+Python
+* pandas
+* numpy
+* statsmodels
+* matplotlib
+Techniques:
+* Data cleaning and reshaping
+* Panel data construction
+* Event-study design
+* Fixed-effects regression
