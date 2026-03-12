@@ -1,0 +1,1091 @@
+year,area_name,month_str,cpi,month,date,prev_cpi,infl_food_away,state_part,state_abbrev,State,min_wage,t0,event_time,year_month,treated_state,post_treatment
+2010," Baltimore-Columbia-Towson, MD",Mar,231.823,3,2010-03-01,231.823,0.0,MD,MD,Maryland,7.25,2015.0,-5.0,2010-03,True,False
+2010," Baltimore-Columbia-Towson, MD",May,236.522,5,2010-05-01,231.823,0.0200670774095703,MD,MD,Maryland,7.25,2015.0,-5.0,2010-05,True,False
+2010," Baltimore-Columbia-Towson, MD",Jul,239.217,7,2010-07-01,236.522,0.0113298629238141,MD,MD,Maryland,7.25,2015.0,-5.0,2010-07,True,False
+2010," Baltimore-Columbia-Towson, MD",Sep,240.655,9,2010-09-01,239.217,0.0059932828101807,MD,MD,Maryland,7.25,2015.0,-5.0,2010-09,True,False
+2010," Baltimore-Columbia-Towson, MD",Nov,240.133,11,2010-11-01,240.655,-0.0021714360803857,MD,MD,Maryland,7.25,2015.0,-5.0,2010-11,True,False
+2011," Baltimore-Columbia-Towson, MD",Jan,240.041,1,2011-01-01,240.133,-0.0003831944300438,MD,MD,Maryland,7.25,2015.0,-4.0,2011-01,True,False
+2011," Baltimore-Columbia-Towson, MD",Mar,240.931,3,2011-03-01,240.041,0.003700843358052,MD,MD,Maryland,7.25,2015.0,-4.0,2011-03,True,False
+2011," Baltimore-Columbia-Towson, MD",May,245.164,5,2011-05-01,240.931,0.0174167889167513,MD,MD,Maryland,7.25,2015.0,-4.0,2011-05,True,False
+2011," Baltimore-Columbia-Towson, MD",Jul,244.314,7,2011-07-01,245.164,-0.0034730911477822,MD,MD,Maryland,7.25,2015.0,-4.0,2011-07,True,False
+2011," Baltimore-Columbia-Towson, MD",Sep,244.443,9,2011-09-01,244.314,0.0005278696898267,MD,MD,Maryland,7.25,2015.0,-4.0,2011-09,True,False
+2011," Baltimore-Columbia-Towson, MD",Nov,246.196,11,2011-11-01,244.443,0.0071458137628539,MD,MD,Maryland,7.25,2015.0,-4.0,2011-11,True,False
+2012," Baltimore-Columbia-Towson, MD",Jan,246.193,1,2012-01-01,246.196,-1.218548749104542e-05,MD,MD,Maryland,7.25,2015.0,-3.0,2012-01,True,False
+2012," Baltimore-Columbia-Towson, MD",Mar,247.251,3,2012-03-01,246.193,0.004288233806843,MD,MD,Maryland,7.25,2015.0,-3.0,2012-03,True,False
+2012," Baltimore-Columbia-Towson, MD",May,248.505,5,2012-05-01,247.251,0.0050589510745844,MD,MD,Maryland,7.25,2015.0,-3.0,2012-05,True,False
+2012," Baltimore-Columbia-Towson, MD",Jul,249.617,7,2012-07-01,248.505,0.0044647770917105,MD,MD,Maryland,7.25,2015.0,-3.0,2012-07,True,False
+2012," Baltimore-Columbia-Towson, MD",Sep,254.554,9,2012-09-01,249.617,0.0195852510796674,MD,MD,Maryland,7.25,2015.0,-3.0,2012-09,True,False
+2012," Baltimore-Columbia-Towson, MD",Nov,255.16,11,2012-11-01,254.554,0.0023778051437659,MD,MD,Maryland,7.25,2015.0,-3.0,2012-11,True,False
+2013," Baltimore-Columbia-Towson, MD",Jan,253.655,1,2013-01-01,255.16,-0.0059157233534854,MD,MD,Maryland,7.25,2015.0,-2.0,2013-01,True,False
+2013," Baltimore-Columbia-Towson, MD",Mar,259.483,3,2013-03-01,253.655,0.0227161138424589,MD,MD,Maryland,7.25,2015.0,-2.0,2013-03,True,False
+2013," Baltimore-Columbia-Towson, MD",May,256.596,5,2013-05-01,259.483,-0.0111883262672289,MD,MD,Maryland,7.25,2015.0,-2.0,2013-05,True,False
+2013," Baltimore-Columbia-Towson, MD",Jul,258.035,7,2013-07-01,256.596,0.0055923710400085,MD,MD,Maryland,7.25,2015.0,-2.0,2013-07,True,False
+2013," Baltimore-Columbia-Towson, MD",Sep,255.839,9,2013-09-01,258.035,-0.0085468942504354,MD,MD,Maryland,7.25,2015.0,-2.0,2013-09,True,False
+2013," Baltimore-Columbia-Towson, MD",Nov,260.887,11,2013-11-01,255.839,0.0195390229960557,MD,MD,Maryland,7.25,2015.0,-2.0,2013-11,True,False
+2014," Baltimore-Columbia-Towson, MD",Jan,269.232,1,2014-01-01,260.887,0.0314860980529632,MD,MD,Maryland,7.25,2015.0,-1.0,2014-01,True,False
+2014," Baltimore-Columbia-Towson, MD",Mar,263.326,3,2014-03-01,269.232,-0.0221806531301647,MD,MD,Maryland,7.25,2015.0,-1.0,2014-03,True,False
+2014," Baltimore-Columbia-Towson, MD",May,264.525,5,2014-05-01,263.326,0.0045429564862988,MD,MD,Maryland,7.25,2015.0,-1.0,2014-05,True,False
+2014," Baltimore-Columbia-Towson, MD",Jul,265.292,7,2014-07-01,264.525,0.0028953413567833,MD,MD,Maryland,7.25,2015.0,-1.0,2014-07,True,False
+2014," Baltimore-Columbia-Towson, MD",Sep,266.812,9,2014-09-01,265.292,0.0057131843942466,MD,MD,Maryland,7.25,2015.0,-1.0,2014-09,True,False
+2014," Baltimore-Columbia-Towson, MD",Nov,274.042,11,2014-11-01,266.812,0.026737088771453,MD,MD,Maryland,7.25,2015.0,-1.0,2014-11,True,False
+2015," Baltimore-Columbia-Towson, MD",Jan,275.376,1,2015-01-01,274.042,0.0048560572149165,MD,MD,Maryland,8.25,2015.0,0.0,2015-01,True,True
+2015," Baltimore-Columbia-Towson, MD",Mar,275.815,3,2015-03-01,275.376,0.0015929145897732,MD,MD,Maryland,8.25,2015.0,0.0,2015-03,True,True
+2015," Baltimore-Columbia-Towson, MD",May,277.742,5,2015-05-01,275.815,0.0069622741072423,MD,MD,Maryland,8.25,2015.0,0.0,2015-05,True,True
+2015," Baltimore-Columbia-Towson, MD",Jul,278.202,7,2015-07-01,277.742,0.0016548433114706,MD,MD,Maryland,8.25,2015.0,0.0,2015-07,True,True
+2015," Baltimore-Columbia-Towson, MD",Sep,278.985,9,2015-09-01,278.202,0.002810548399089,MD,MD,Maryland,8.25,2015.0,0.0,2015-09,True,True
+2015," Baltimore-Columbia-Towson, MD",Nov,279.387,11,2015-11-01,278.985,0.0014399005303129,MD,MD,Maryland,8.25,2015.0,0.0,2015-11,True,True
+2016," Baltimore-Columbia-Towson, MD",Jan,280.37,1,2016-01-01,279.387,0.0035122419568169,MD,MD,Maryland,8.75,2015.0,1.0,2016-01,True,True
+2016," Baltimore-Columbia-Towson, MD",Mar,281.178,3,2016-03-01,280.37,0.002877761322706,MD,MD,Maryland,8.75,2015.0,1.0,2016-03,True,True
+2016," Baltimore-Columbia-Towson, MD",May,282.19,5,2016-05-01,281.178,0.0035926821847214,MD,MD,Maryland,8.75,2015.0,1.0,2016-05,True,True
+2016," Baltimore-Columbia-Towson, MD",Jul,286.038,7,2016-07-01,282.19,0.013544066196907,MD,MD,Maryland,8.75,2015.0,1.0,2016-07,True,True
+2016," Baltimore-Columbia-Towson, MD",Sep,286.487,9,2016-09-01,286.038,0.0015684907804933,MD,MD,Maryland,8.75,2015.0,1.0,2016-09,True,True
+2016," Baltimore-Columbia-Towson, MD",Nov,286.487,11,2016-11-01,286.487,0.0,MD,MD,Maryland,8.75,2015.0,1.0,2016-11,True,True
+2017," Baltimore-Columbia-Towson, MD",Jan,286.53,1,2017-01-01,286.487,0.0001500828075977,MD,MD,Maryland,8.75,2015.0,2.0,2017-01,True,True
+2017," Baltimore-Columbia-Towson, MD",Mar,286.536,3,2017-03-01,286.53,2.0939996441704523e-05,MD,MD,Maryland,8.75,2015.0,2.0,2017-03,True,True
+2017," Baltimore-Columbia-Towson, MD",May,290.811,5,2017-05-01,286.536,0.0148093889177625,MD,MD,Maryland,8.75,2015.0,2.0,2017-05,True,True
+2017," Baltimore-Columbia-Towson, MD",Jul,290.94,7,2017-07-01,290.811,0.000443488716356,MD,MD,Maryland,8.75,2015.0,2.0,2017-07,True,True
+2017," Baltimore-Columbia-Towson, MD",Sep,292.747,9,2017-09-01,290.94,0.0061916944284234,MD,MD,Maryland,8.75,2015.0,2.0,2017-09,True,True
+2017," Baltimore-Columbia-Towson, MD",Nov,293.236,11,2017-11-01,292.747,0.0016689907847506,MD,MD,Maryland,8.75,2015.0,2.0,2017-11,True,True
+2017," Baltimore-Columbia-Towson, MD",Dec,293.236,12,2017-12-01,293.236,0.0,MD,MD,Maryland,8.75,2015.0,2.0,2017-12,True,True
+2018," Baltimore-Columbia-Towson, MD",Feb,291.207,2,2018-02-01,293.236,-0.0069433910633396,MD,MD,Maryland,10.1,2015.0,3.0,2018-02,True,True
+2018," Baltimore-Columbia-Towson, MD",Apr,291.236,4,2018-04-01,291.207,9.958055989667258e-05,MD,MD,Maryland,10.1,2015.0,3.0,2018-04,True,True
+2018," Baltimore-Columbia-Towson, MD",Jun,295.799,6,2018-06-01,291.236,0.0155462345533283,MD,MD,Maryland,10.1,2015.0,3.0,2018-06,True,True
+2018," Baltimore-Columbia-Towson, MD",Aug,297.066,8,2018-08-01,295.799,0.0042741667288455,MD,MD,Maryland,10.1,2015.0,3.0,2018-08,True,True
+2018," Baltimore-Columbia-Towson, MD",Oct,297.066,10,2018-10-01,297.066,0.0,MD,MD,Maryland,10.1,2015.0,3.0,2018-10,True,True
+2018," Baltimore-Columbia-Towson, MD",Dec,299.923,12,2018-12-01,297.066,0.0095714387077876,MD,MD,Maryland,10.1,2015.0,3.0,2018-12,True,True
+2019," Baltimore-Columbia-Towson, MD",Feb,299.884,2,2019-02-01,299.923,-0.0001300418303058,MD,MD,Maryland,11.0,2015.0,4.0,2019-02,True,True
+2019," Baltimore-Columbia-Towson, MD",Apr,306.673,4,2019-04-01,299.884,0.0223863001209334,MD,MD,Maryland,11.0,2015.0,4.0,2019-04,True,True
+2019," Baltimore-Columbia-Towson, MD",Jun,306.042,6,2019-06-01,306.673,-0.0020596858998871,MD,MD,Maryland,11.0,2015.0,4.0,2019-06,True,True
+2019," Baltimore-Columbia-Towson, MD",Aug,305.904,8,2019-08-01,306.042,-0.000451020195701,MD,MD,Maryland,11.0,2015.0,4.0,2019-08,True,True
+2019," Baltimore-Columbia-Towson, MD",Oct,306.359,10,2019-10-01,305.904,0.0014862896623188,MD,MD,Maryland,11.0,2015.0,4.0,2019-10,True,True
+2019," Baltimore-Columbia-Towson, MD",Dec,308.602,12,2019-12-01,306.359,0.0072948038870928,MD,MD,Maryland,11.0,2015.0,4.0,2019-12,True,True
+2010," Chicago-Naperville-Elgin, IL-IN-WI",Feb,207.489,2,2010-02-01,207.434,0.0002651094314947,IL-IN-WI,IL,Illinois,8.25,2019.0,-9.0,2010-02,True,False
+2010," Chicago-Naperville-Elgin, IL-IN-WI",Mar,207.819,3,2010-03-01,207.489,0.0015891823391376,IL-IN-WI,IL,Illinois,8.25,2019.0,-9.0,2010-03,True,False
+2010," Chicago-Naperville-Elgin, IL-IN-WI",Apr,207.936,4,2010-04-01,207.819,0.000562831490126,IL-IN-WI,IL,Illinois,8.25,2019.0,-9.0,2010-04,True,False
+2010," Chicago-Naperville-Elgin, IL-IN-WI",May,207.512,5,2010-05-01,207.936,-0.0020411707227472,IL-IN-WI,IL,Illinois,8.25,2019.0,-9.0,2010-05,True,False
+2010," Chicago-Naperville-Elgin, IL-IN-WI",Jun,208.19,6,2010-06-01,207.512,0.0032619549637944,IL-IN-WI,IL,Illinois,8.25,2019.0,-9.0,2010-06,True,False
+2010," Chicago-Naperville-Elgin, IL-IN-WI",Jul,207.932,7,2010-07-01,208.19,-0.0012400211142864,IL-IN-WI,IL,Illinois,8.25,2019.0,-9.0,2010-07,True,False
+2010," Chicago-Naperville-Elgin, IL-IN-WI",Aug,208.023,8,2010-08-01,207.932,0.0004375473378219,IL-IN-WI,IL,Illinois,8.25,2019.0,-9.0,2010-08,True,False
+2010," Chicago-Naperville-Elgin, IL-IN-WI",Sep,208.18,9,2010-09-01,208.023,0.0007544395761041,IL-IN-WI,IL,Illinois,8.25,2019.0,-9.0,2010-09,True,False
+2010," Chicago-Naperville-Elgin, IL-IN-WI",Oct,208.484,10,2010-10-01,208.18,0.001459209597864,IL-IN-WI,IL,Illinois,8.25,2019.0,-9.0,2010-10,True,False
+2010," Chicago-Naperville-Elgin, IL-IN-WI",Nov,208.938,11,2010-11-01,208.484,0.0021752575523938,IL-IN-WI,IL,Illinois,8.25,2019.0,-9.0,2010-11,True,False
+2010," Chicago-Naperville-Elgin, IL-IN-WI",Dec,209.791,12,2010-12-01,208.938,0.0040742398063775,IL-IN-WI,IL,Illinois,8.25,2019.0,-9.0,2010-12,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",Jan,210.474,1,2011-01-01,209.791,0.0032503330103885,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-01,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",Feb,209.636,2,2011-02-01,210.474,-0.0039894366305937,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-02,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",Mar,210.781,3,2011-03-01,209.636,0.005446986353923,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-03,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",Apr,211.61,4,2011-04-01,210.781,0.0039252780690048,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-04,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",May,210.725,5,2011-05-01,211.61,-0.0041909919631342,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-05,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",Jun,212.251,6,2011-06-01,210.725,0.0072155707220176,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-06,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",Jul,212.533,7,2011-07-01,212.251,0.0013277338196715,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-07,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",Aug,212.097,8,2011-08-01,212.533,-0.0020535532262,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-08,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",Sep,214.71,9,2011-09-01,212.097,0.0122445632195802,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-09,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",Oct,214.577,10,2011-10-01,214.71,-0.0006196321074494,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-10,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",Nov,214.776,11,2011-11-01,214.577,0.0009269762375003,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-11,True,False
+2011," Chicago-Naperville-Elgin, IL-IN-WI",Dec,215.383,12,2011-12-01,214.776,0.0028222141249667,IL-IN-WI,IL,Illinois,8.25,2019.0,-8.0,2011-12,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",Jan,215.486,1,2012-01-01,215.383,0.0004781035626235,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-01,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",Feb,215.032,2,2012-02-01,215.486,-0.0021090879744498,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-02,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",Mar,215.444,3,2012-03-01,215.032,0.0019141607234676,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-03,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",Apr,217.386,4,2012-04-01,215.444,0.0089735602041285,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-04,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",May,218.12,5,2012-05-01,217.386,0.0033707948684575,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-05,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",Jun,219.074,6,2012-06-01,218.12,0.0043642022268253,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-06,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",Jul,221.27,7,2012-07-01,219.074,0.0099741029981537,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-07,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",Aug,221.655,8,2012-08-01,221.27,0.0017384437408676,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-08,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",Sep,222.008,9,2012-09-01,221.655,0.0015912982353256,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-09,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",Oct,222.023,10,2012-10-01,222.008,6.756285036768617e-05,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-10,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",Nov,222.177,11,2012-11-01,222.023,0.0006933813875278,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-11,True,False
+2012," Chicago-Naperville-Elgin, IL-IN-WI",Dec,223.362,12,2012-12-01,222.177,0.005319412191719,IL-IN-WI,IL,Illinois,8.25,2019.0,-7.0,2012-12,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",Jan,223.404,1,2013-01-01,223.362,0.0001880178891129,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-01,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",Feb,223.631,2,2013-02-01,223.404,0.0010155805228251,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-02,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",Mar,224.023,3,2013-03-01,223.631,0.0017513530547992,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-03,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",Apr,222.862,4,2013-04-01,224.023,-0.0051959793328251,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-04,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",May,222.998,5,2013-05-01,222.862,0.0006100569874751,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-05,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",Jun,224.096,6,2013-06-01,222.998,0.0049117286630719,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-06,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",Jul,224.239,7,2013-07-01,224.096,0.0006379158658118,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-07,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",Aug,224.231,8,2013-08-01,224.239,-3.567685687233535e-05,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-08,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",Sep,224.118,9,2013-09-01,224.231,-0.0005040716156061,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-09,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",Oct,224.446,10,2013-10-01,224.118,0.0014624448616427,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-10,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",Nov,224.607,11,2013-11-01,224.446,0.0007170646088487,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-11,True,False
+2013," Chicago-Naperville-Elgin, IL-IN-WI",Dec,224.607,12,2013-12-01,224.607,0.0,IL-IN-WI,IL,Illinois,8.25,2019.0,-6.0,2013-12,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",Jan,224.183,1,2014-01-01,224.607,-0.0018895257298554,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-01,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",Feb,229.943,2,2014-02-01,224.183,0.0253687695152029,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-02,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",Mar,230.312,3,2014-03-01,229.943,0.001603459295655,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-03,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",Apr,231.27,4,2014-04-01,230.312,0.0041509477213459,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-04,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",May,231.989,5,2014-05-01,231.27,0.0031040976098566,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-05,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",Jun,231.582,6,2014-06-01,231.989,-0.0017559342779227,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-06,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",Jul,231.642,7,2014-07-01,231.582,0.0002590539364781,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-07,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",Aug,231.642,8,2014-08-01,231.642,0.0,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-08,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",Sep,233.945,9,2014-09-01,231.642,0.0098929685880939,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-09,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",Oct,234.207,10,2014-10-01,233.945,0.0011192947049387,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-10,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",Nov,235.579,11,2014-11-01,234.207,0.0058409739783877,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-11,True,False
+2014," Chicago-Naperville-Elgin, IL-IN-WI",Dec,235.088,12,2014-12-01,235.579,-0.0020864015455224,IL-IN-WI,IL,Illinois,8.25,2019.0,-5.0,2014-12,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",Jan,235.255,1,2015-01-01,235.088,0.0007101200911581,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-01,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",Feb,236.108,2,2015-02-01,235.255,0.003619295240151,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-02,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",Mar,236.57,3,2015-03-01,236.108,0.0019548197594163,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-03,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",Apr,237.745,4,2015-04-01,236.57,0.0049545234858232,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-04,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",May,237.04,5,2015-05-01,237.745,-0.0029697674448296,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-05,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",Jun,239.574,6,2015-06-01,237.04,0.0106334428975767,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-06,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",Jul,239.735,7,2015-07-01,239.574,0.0006718004713253,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-07,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",Aug,240.318,8,2015-08-01,239.735,0.0024288996699111,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-08,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",Sep,242.183,9,2015-09-01,240.318,0.0077305924257595,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-09,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",Oct,242.372,10,2015-10-01,242.183,0.0007800972421492,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-10,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",Nov,243.097,11,2015-11-01,242.372,0.0029868046733243,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-11,True,False
+2015," Chicago-Naperville-Elgin, IL-IN-WI",Dec,244.185,12,2015-12-01,243.097,0.0044655940832267,IL-IN-WI,IL,Illinois,8.25,2019.0,-4.0,2015-12,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",Jan,245.031,1,2016-01-01,244.185,0.0034585984240669,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-01,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",Feb,245.031,2,2016-02-01,245.031,0.0,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-02,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",Mar,245.032,3,2016-03-01,245.031,4.081107938702644e-06,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-03,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",Apr,247.301,4,2016-04-01,245.032,0.0092174039302603,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-04,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",May,247.752,5,2016-05-01,247.301,0.00182202764055,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-05,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",Jun,248.33,6,2016-06-01,247.752,0.0023302609711723,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-06,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",Jul,248.595,7,2016-07-01,248.33,0.0010665594410461,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-07,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",Aug,248.998,8,2016-08-01,248.595,0.0016197980603189,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-08,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",Sep,248.982,9,2016-09-01,248.998,-6.425960884204329e-05,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-09,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",Oct,250.838,10,2016-10-01,248.982,0.0074267077379257,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-10,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",Nov,250.838,11,2016-11-01,250.838,0.0,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-11,True,False
+2016," Chicago-Naperville-Elgin, IL-IN-WI",Dec,250.838,12,2016-12-01,250.838,0.0,IL-IN-WI,IL,Illinois,8.25,2019.0,-3.0,2016-12,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",Jan,250.726,1,2017-01-01,250.838,-0.0004466030331586,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-01,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",Feb,250.726,2,2017-02-01,250.726,0.0,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-02,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",Mar,250.953,3,2017-03-01,250.726,0.0009049612022504,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-03,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",Apr,252.175,4,2017-04-01,250.953,0.0048576203387877,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-04,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",May,252.623,5,2017-05-01,252.175,0.0017749678787115,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-05,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",Jun,252.87,6,2017-06-01,252.623,0.000977263857889,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-06,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",Jul,252.94,7,2017-07-01,252.87,0.0002767837743302,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-07,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",Aug,253.003,8,2017-08-01,252.94,0.0002490399128971,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-08,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",Sep,253.69,9,2017-09-01,253.003,0.0027117028298331,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-09,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",Oct,253.649,10,2017-10-01,253.69,-0.0001616276300033,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-10,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",Nov,253.91,11,2017-11-01,253.649,0.0010284519553591,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-11,True,False
+2017," Chicago-Naperville-Elgin, IL-IN-WI",Dec,253.904,12,2017-12-01,253.91,-2.363069943012164e-05,IL-IN-WI,IL,Illinois,8.25,2019.0,-2.0,2017-12,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",Jan,256.782,1,2018-01-01,253.904,0.0112712330807145,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-01,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",Feb,257.364,2,2018-02-01,256.782,0.0022639493396239,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-02,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",Mar,257.476,3,2018-03-01,257.364,0.0004350866357185,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-03,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",Apr,257.476,4,2018-04-01,257.476,0.0,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-04,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",May,260.567,5,2018-05-01,257.476,0.0119335139439575,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-05,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",Jun,262.01,6,2018-06-01,260.567,0.0055226451511503,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-06,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",Jul,262.199,7,2018-07-01,262.01,0.0007210864681432,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-07,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",Aug,262.199,8,2018-08-01,262.199,0.0,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-08,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",Sep,263.823,9,2018-09-01,262.199,0.0061746663059087,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-09,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",Oct,263.823,10,2018-10-01,263.823,0.0,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-10,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",Nov,264.147,11,2018-11-01,263.823,0.0012273426167093,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-11,True,False
+2018," Chicago-Naperville-Elgin, IL-IN-WI",Dec,265.049,12,2018-12-01,264.147,0.0034089481912422,IL-IN-WI,IL,Illinois,8.25,2019.0,-1.0,2018-12,True,False
+2019," Chicago-Naperville-Elgin, IL-IN-WI",Jan,265.341,1,2019-01-01,265.049,0.0011010766775427,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-01,True,True
+2019," Chicago-Naperville-Elgin, IL-IN-WI",Feb,265.129,2,2019-02-01,265.341,-0.0007992912371541,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-02,True,True
+2019," Chicago-Naperville-Elgin, IL-IN-WI",Mar,265.703,3,2019-03-01,265.129,0.0021626436376021,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-03,True,True
+2019," Chicago-Naperville-Elgin, IL-IN-WI",Apr,267.41,4,2019-04-01,265.703,0.0064039174947572,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-04,True,True
+2019," Chicago-Naperville-Elgin, IL-IN-WI",May,269.857,5,2019-05-01,267.41,0.0091091279390287,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-05,True,True
+2019," Chicago-Naperville-Elgin, IL-IN-WI",Jun,269.805,6,2019-06-01,269.857,-0.0001927132173875,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-06,True,True
+2019," Chicago-Naperville-Elgin, IL-IN-WI",Jul,270.406,7,2019-07-01,269.805,0.002225057423697,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-07,True,True
+2019," Chicago-Naperville-Elgin, IL-IN-WI",Aug,270.406,8,2019-08-01,270.406,0.0,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-08,True,True
+2019," Chicago-Naperville-Elgin, IL-IN-WI",Sep,270.847,9,2019-09-01,270.406,0.001629552529363,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-09,True,True
+2019," Chicago-Naperville-Elgin, IL-IN-WI",Oct,271.474,10,2019-10-01,270.847,0.0023122847146357,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-10,True,True
+2019," Chicago-Naperville-Elgin, IL-IN-WI",Nov,271.631,11,2019-11-01,271.474,0.0005781570943854,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-11,True,True
+2019," Chicago-Naperville-Elgin, IL-IN-WI",Dec,271.631,12,2019-12-01,271.631,0.0,IL-IN-WI,IL,Illinois,9.25,2019.0,0.0,2019-12,True,True
+2010," Houston-The Woodlands-Sugar Land, TX",Apr,193.069,4,2010-04-01,192.674,0.0020479964020703,TX,TX,Texas,7.25,,,2010-04,False,False
+2010," Houston-The Woodlands-Sugar Land, TX",Jun,193.413,6,2010-06-01,193.069,0.0017801609950476,TX,TX,Texas,7.25,,,2010-06,False,False
+2010," Houston-The Woodlands-Sugar Land, TX",Aug,194.138,8,2010-08-01,193.413,0.0037414474262131,TX,TX,Texas,7.25,,,2010-08,False,False
+2010," Houston-The Woodlands-Sugar Land, TX",Oct,194.443,10,2010-10-01,194.138,0.0015698145953342,TX,TX,Texas,7.25,,,2010-10,False,False
+2010," Houston-The Woodlands-Sugar Land, TX",Dec,195.755,12,2010-12-01,194.443,0.0067248163465443,TX,TX,Texas,7.25,,,2010-12,False,False
+2011," Houston-The Woodlands-Sugar Land, TX",Feb,196.502,2,2011-02-01,195.755,0.0038087320457034,TX,TX,Texas,7.25,,,2011-02,False,False
+2011," Houston-The Woodlands-Sugar Land, TX",Apr,196.032,4,2011-04-01,196.502,-0.0023946981642577,TX,TX,Texas,7.25,,,2011-04,False,False
+2011," Houston-The Woodlands-Sugar Land, TX",Jun,197.891,6,2011-06-01,196.032,0.0094384628501806,TX,TX,Texas,7.25,,,2011-06,False,False
+2011," Houston-The Woodlands-Sugar Land, TX",Aug,199.375,8,2011-08-01,197.891,0.007471099478618,TX,TX,Texas,7.25,,,2011-08,False,False
+2011," Houston-The Woodlands-Sugar Land, TX",Oct,200.786,10,2011-10-01,199.375,0.0070521907322973,TX,TX,Texas,7.25,,,2011-10,False,False
+2011," Houston-The Woodlands-Sugar Land, TX",Dec,200.517,12,2011-12-01,200.786,-0.0013406330891587,TX,TX,Texas,7.25,,,2011-12,False,False
+2012," Houston-The Woodlands-Sugar Land, TX",Feb,201.404,2,2012-02-01,200.517,0.0044138098781756,TX,TX,Texas,7.25,,,2012-02,False,False
+2012," Houston-The Woodlands-Sugar Land, TX",Apr,200.032,4,2012-04-01,201.404,-0.0068354873110205,TX,TX,Texas,7.25,,,2012-04,False,False
+2012," Houston-The Woodlands-Sugar Land, TX",Jun,203.886,6,2012-06-01,200.032,0.0190836603653385,TX,TX,Texas,7.25,,,2012-06,False,False
+2012," Houston-The Woodlands-Sugar Land, TX",Aug,205.182,8,2012-08-01,203.886,0.0063363760360655,TX,TX,Texas,7.25,,,2012-08,False,False
+2012," Houston-The Woodlands-Sugar Land, TX",Oct,206.602,10,2012-10-01,205.182,0.0068968470299859,TX,TX,Texas,7.25,,,2012-10,False,False
+2012," Houston-The Woodlands-Sugar Land, TX",Dec,206.715,12,2012-12-01,206.602,0.0005467958144258,TX,TX,Texas,7.25,,,2012-12,False,False
+2013," Houston-The Woodlands-Sugar Land, TX",Feb,207.735,2,2013-02-01,206.715,0.0049221959675724,TX,TX,Texas,7.25,,,2013-02,False,False
+2013," Houston-The Woodlands-Sugar Land, TX",Apr,208.003,4,2013-04-01,207.735,0.0012892737114382,TX,TX,Texas,7.25,,,2013-04,False,False
+2013," Houston-The Woodlands-Sugar Land, TX",Jun,208.125,6,2013-06-01,208.003,0.0005863580604792,TX,TX,Texas,7.25,,,2013-06,False,False
+2013," Houston-The Woodlands-Sugar Land, TX",Aug,208.121,8,2013-08-01,208.125,-1.9219403911030497e-05,TX,TX,Texas,7.25,,,2013-08,False,False
+2013," Houston-The Woodlands-Sugar Land, TX",Oct,209.619,10,2013-10-01,208.121,0.0071719558626925,TX,TX,Texas,7.25,,,2013-10,False,False
+2013," Houston-The Woodlands-Sugar Land, TX",Dec,209.583,12,2013-12-01,209.619,-0.0001717549061721,TX,TX,Texas,7.25,,,2013-12,False,False
+2014," Houston-The Woodlands-Sugar Land, TX",Feb,208.795,2,2014-02-01,209.583,-0.0037669329257061,TX,TX,Texas,7.25,,,2014-02,False,False
+2014," Houston-The Woodlands-Sugar Land, TX",Apr,211.261,4,2014-04-01,208.795,0.0117414265259414,TX,TX,Texas,7.25,,,2014-04,False,False
+2014," Houston-The Woodlands-Sugar Land, TX",Jun,212.683,6,2014-06-01,211.261,0.0067084583478029,TX,TX,Texas,7.25,,,2014-06,False,False
+2014," Houston-The Woodlands-Sugar Land, TX",Aug,213.843,8,2014-08-01,212.683,0.0054393066775952,TX,TX,Texas,7.25,,,2014-08,False,False
+2014," Houston-The Woodlands-Sugar Land, TX",Oct,214.266,10,2014-10-01,213.843,0.0019761328897773,TX,TX,Texas,7.25,,,2014-10,False,False
+2014," Houston-The Woodlands-Sugar Land, TX",Dec,215.838,12,2014-12-01,214.266,0.0073098924907322,TX,TX,Texas,7.25,,,2014-12,False,False
+2015," Houston-The Woodlands-Sugar Land, TX",Feb,217.763,2,2015-02-01,215.838,0.0088791891496251,TX,TX,Texas,7.25,,,2015-02,False,False
+2015," Houston-The Woodlands-Sugar Land, TX",Apr,218.587,4,2015-04-01,217.763,0.0037767891805682,TX,TX,Texas,7.25,,,2015-04,False,False
+2015," Houston-The Woodlands-Sugar Land, TX",Jun,218.702,6,2015-06-01,218.587,0.0005259679646698,TX,TX,Texas,7.25,,,2015-06,False,False
+2015," Houston-The Woodlands-Sugar Land, TX",Aug,219.234,8,2015-08-01,218.702,0.0024295799463542,TX,TX,Texas,7.25,,,2015-08,False,False
+2015," Houston-The Woodlands-Sugar Land, TX",Oct,220.072,10,2015-10-01,219.234,0.0038151130029184,TX,TX,Texas,7.25,,,2015-10,False,False
+2015," Houston-The Woodlands-Sugar Land, TX",Dec,220.377,12,2015-12-01,220.072,0.0013849505788474,TX,TX,Texas,7.25,,,2015-12,False,False
+2016," Houston-The Woodlands-Sugar Land, TX",Feb,220.716,2,2016-02-01,220.377,0.001537091120217,TX,TX,Texas,7.25,,,2016-02,False,False
+2016," Houston-The Woodlands-Sugar Land, TX",Apr,221.077,4,2016-04-01,220.716,0.0016342498878234,TX,TX,Texas,7.25,,,2016-04,False,False
+2016," Houston-The Woodlands-Sugar Land, TX",Jun,221.338,6,2016-06-01,221.077,0.0011798877989175,TX,TX,Texas,7.25,,,2016-06,False,False
+2016," Houston-The Woodlands-Sugar Land, TX",Aug,221.871,8,2016-08-01,221.338,0.0024051869747543,TX,TX,Texas,7.25,,,2016-08,False,False
+2016," Houston-The Woodlands-Sugar Land, TX",Oct,222.609,10,2016-10-01,221.871,0.003320737392813,TX,TX,Texas,7.25,,,2016-10,False,False
+2016," Houston-The Woodlands-Sugar Land, TX",Dec,223.653,12,2016-12-01,222.609,0.0046788743141537,TX,TX,Texas,7.25,,,2016-12,False,False
+2017," Houston-The Woodlands-Sugar Land, TX",Feb,224.575,2,2017-02-01,223.653,0.0041139835101473,TX,TX,Texas,7.25,,,2017-02,False,False
+2017," Houston-The Woodlands-Sugar Land, TX",Apr,224.38,4,2017-04-01,224.575,-0.0008686839984521,TX,TX,Texas,7.25,,,2017-04,False,False
+2017," Houston-The Woodlands-Sugar Land, TX",Jun,224.162,6,2017-06-01,224.38,-0.0009720383694942,TX,TX,Texas,7.25,,,2017-06,False,False
+2017," Houston-The Woodlands-Sugar Land, TX",Aug,229.063,8,2017-08-01,224.162,0.0216280701416327,TX,TX,Texas,7.25,,,2017-08,False,False
+2017," Houston-The Woodlands-Sugar Land, TX",Oct,224.684,10,2017-10-01,229.063,-0.019302104285459,TX,TX,Texas,7.25,,,2017-10,False,False
+2017," Houston-The Woodlands-Sugar Land, TX",Dec,230.1,12,2017-12-01,224.684,0.0238190264378221,TX,TX,Texas,7.25,,,2017-12,False,False
+2018," Houston-The Woodlands-Sugar Land, TX",Feb,231.299,2,2018-02-01,230.1,0.0051972487971898,TX,TX,Texas,7.25,,,2018-02,False,False
+2018," Houston-The Woodlands-Sugar Land, TX",Apr,230.734,4,2018-04-01,231.299,-0.0024457139712081,TX,TX,Texas,7.25,,,2018-04,False,False
+2018," Houston-The Woodlands-Sugar Land, TX",Jun,232.207,6,2018-06-01,230.734,0.0063636833675904,TX,TX,Texas,7.25,,,2018-06,False,False
+2018," Houston-The Woodlands-Sugar Land, TX",Aug,233.254,8,2018-08-01,232.207,0.004498773327298,TX,TX,Texas,7.25,,,2018-08,False,False
+2018," Houston-The Woodlands-Sugar Land, TX",Oct,233.996,10,2018-10-01,233.254,0.0031760326323126,TX,TX,Texas,7.25,,,2018-10,False,False
+2018," Houston-The Woodlands-Sugar Land, TX",Dec,235.608,12,2018-12-01,233.996,0.0068653858638265,TX,TX,Texas,7.25,,,2018-12,False,False
+2019," Houston-The Woodlands-Sugar Land, TX",Feb,235.884,2,2019-02-01,235.608,0.0011707517053318,TX,TX,Texas,7.25,,,2019-02,False,False
+2019," Houston-The Woodlands-Sugar Land, TX",Apr,237.045,4,2019-04-01,235.884,0.0049098377655152,TX,TX,Texas,7.25,,,2019-04,False,False
+2019," Houston-The Woodlands-Sugar Land, TX",Jun,237.125,6,2019-06-01,237.045,0.0003374317260016,TX,TX,Texas,7.25,,,2019-06,False,False
+2019," Houston-The Woodlands-Sugar Land, TX",Aug,238.468,8,2019-08-01,237.125,0.0056477011636051,TX,TX,Texas,7.25,,,2019-08,False,False
+2019," Houston-The Woodlands-Sugar Land, TX",Oct,239.75,10,2019-10-01,238.468,0.0053615843447643,TX,TX,Texas,7.25,,,2019-10,False,False
+2019," Houston-The Woodlands-Sugar Land, TX",Dec,242.546,12,2019-12-01,239.75,0.0115946693466293,TX,TX,Texas,7.25,,,2019-12,False,False
+2010," Los Angeles-Riverside-Orange County, CA",Feb,207.954,2,2010-02-01,208.057,-0.0004951792241296,CA,CA,California,8.0,2014.0,-4.0,2010-02,True,False
+2010," Los Angeles-Riverside-Orange County, CA",Mar,207.42,3,2010-03-01,207.954,-0.002571178235458,CA,CA,California,8.0,2014.0,-4.0,2010-03,True,False
+2010," Los Angeles-Riverside-Orange County, CA",Apr,208.794,4,2010-04-01,207.42,0.0066023968018349,CA,CA,California,8.0,2014.0,-4.0,2010-04,True,False
+2010," Los Angeles-Riverside-Orange County, CA",May,208.585,5,2010-05-01,208.794,-0.0010014879400666,CA,CA,California,8.0,2014.0,-4.0,2010-05,True,False
+2010," Los Angeles-Riverside-Orange County, CA",Jun,208.623,6,2010-06-01,208.585,0.0001821633339016,CA,CA,California,8.0,2014.0,-4.0,2010-06,True,False
+2010," Los Angeles-Riverside-Orange County, CA",Jul,209.07,7,2010-07-01,208.623,0.0021403287612793,CA,CA,California,8.0,2014.0,-4.0,2010-07,True,False
+2010," Los Angeles-Riverside-Orange County, CA",Aug,209.695,8,2010-08-01,209.07,0.0029849699189981,CA,CA,California,8.0,2014.0,-4.0,2010-08,True,False
+2010," Los Angeles-Riverside-Orange County, CA",Sep,211.203,9,2010-09-01,209.695,0.0071656622391413,CA,CA,California,8.0,2014.0,-4.0,2010-09,True,False
+2010," Los Angeles-Riverside-Orange County, CA",Oct,211.921,10,2010-10-01,211.203,0.003393807437801,CA,CA,California,8.0,2014.0,-4.0,2010-10,True,False
+2010," Los Angeles-Riverside-Orange County, CA",Nov,212.121,11,2010-11-01,211.921,0.0009433028559922,CA,CA,California,8.0,2014.0,-4.0,2010-11,True,False
+2010," Los Angeles-Riverside-Orange County, CA",Dec,212.317,12,2010-12-01,212.121,0.0009235742979285,CA,CA,California,8.0,2014.0,-4.0,2010-12,True,False
+2011," Los Angeles-Riverside-Orange County, CA",Jan,212.225,1,2011-01-01,212.317,-0.0004334082443673,CA,CA,California,8.0,2014.0,-3.0,2011-01,True,False
+2011," Los Angeles-Riverside-Orange County, CA",Feb,211.782,2,2011-02-01,212.225,-0.00208958890392,CA,CA,California,8.0,2014.0,-3.0,2011-02,True,False
+2011," Los Angeles-Riverside-Orange County, CA",Mar,213.995,3,2011-03-01,211.782,0.010395206542805,CA,CA,California,8.0,2014.0,-3.0,2011-03,True,False
+2011," Los Angeles-Riverside-Orange County, CA",Apr,214.816,4,2011-04-01,213.995,0.0038291974934248,CA,CA,California,8.0,2014.0,-3.0,2011-04,True,False
+2011," Los Angeles-Riverside-Orange County, CA",May,215.908,5,2011-05-01,214.816,0.005070543269686,CA,CA,California,8.0,2014.0,-3.0,2011-05,True,False
+2011," Los Angeles-Riverside-Orange County, CA",Jun,216.969,6,2011-06-01,215.908,0.0049020951665212,CA,CA,California,8.0,2014.0,-3.0,2011-06,True,False
+2011," Los Angeles-Riverside-Orange County, CA",Jul,215.243,7,2011-07-01,216.969,-0.0079868637387088,CA,CA,California,8.0,2014.0,-3.0,2011-07,True,False
+2011," Los Angeles-Riverside-Orange County, CA",Aug,215.239,8,2011-08-01,215.243,-1.858381999753078e-05,CA,CA,California,8.0,2014.0,-3.0,2011-08,True,False
+2011," Los Angeles-Riverside-Orange County, CA",Sep,214.94,9,2011-09-01,215.239,-0.0013901192208347,CA,CA,California,8.0,2014.0,-3.0,2011-09,True,False
+2011," Los Angeles-Riverside-Orange County, CA",Oct,215.982,10,2011-10-01,214.94,0.0048361514654091,CA,CA,California,8.0,2014.0,-3.0,2011-10,True,False
+2011," Los Angeles-Riverside-Orange County, CA",Nov,217.167,11,2011-11-01,215.982,0.0054715719366118,CA,CA,California,8.0,2014.0,-3.0,2011-11,True,False
+2011," Los Angeles-Riverside-Orange County, CA",Dec,217.578,12,2011-12-01,217.167,0.0018907641143357,CA,CA,California,8.0,2014.0,-3.0,2011-12,True,False
+2012," Los Angeles-Riverside-Orange County, CA",Jan,218.288,1,2012-01-01,217.578,0.0032578848911537,CA,CA,California,8.0,2014.0,-2.0,2012-01,True,False
+2012," Los Angeles-Riverside-Orange County, CA",Feb,219.058,2,2012-02-01,218.288,0.0035212431146609,CA,CA,California,8.0,2014.0,-2.0,2012-02,True,False
+2012," Los Angeles-Riverside-Orange County, CA",Mar,219.384,3,2012-03-01,219.058,0.0014870840844478,CA,CA,California,8.0,2014.0,-2.0,2012-03,True,False
+2012," Los Angeles-Riverside-Orange County, CA",Apr,219.67,4,2012-04-01,219.384,0.0013028012064673,CA,CA,California,8.0,2014.0,-2.0,2012-04,True,False
+2012," Los Angeles-Riverside-Orange County, CA",May,220.409,5,2012-05-01,219.67,0.0033584910646808,CA,CA,California,8.0,2014.0,-2.0,2012-05,True,False
+2012," Los Angeles-Riverside-Orange County, CA",Jun,220.56,6,2012-06-01,220.409,0.0006848554247662,CA,CA,California,8.0,2014.0,-2.0,2012-06,True,False
+2012," Los Angeles-Riverside-Orange County, CA",Jul,220.567,7,2012-07-01,220.56,3.173689209923225e-05,CA,CA,California,8.0,2014.0,-2.0,2012-07,True,False
+2012," Los Angeles-Riverside-Orange County, CA",Aug,221.312,8,2012-08-01,220.567,0.0033719670131304,CA,CA,California,8.0,2014.0,-2.0,2012-08,True,False
+2012," Los Angeles-Riverside-Orange County, CA",Sep,221.553,9,2012-09-01,221.312,0.0010883678944582,CA,CA,California,8.0,2014.0,-2.0,2012-09,True,False
+2012," Los Angeles-Riverside-Orange County, CA",Oct,222.051,10,2012-10-01,221.553,0.0022452467029463,CA,CA,California,8.0,2014.0,-2.0,2012-10,True,False
+2012," Los Angeles-Riverside-Orange County, CA",Nov,222.271,11,2012-11-01,222.051,0.0009902729010873,CA,CA,California,8.0,2014.0,-2.0,2012-11,True,False
+2012," Los Angeles-Riverside-Orange County, CA",Dec,222.386,12,2012-12-01,222.271,0.0005172526354648,CA,CA,California,8.0,2014.0,-2.0,2012-12,True,False
+2013," Los Angeles-Riverside-Orange County, CA",Jan,222.995,1,2013-01-01,222.386,0.0027347389293614,CA,CA,California,8.0,2014.0,-1.0,2013-01,True,False
+2013," Los Angeles-Riverside-Orange County, CA",Feb,221.35,2,2013-02-01,222.995,-0.0074041905059392,CA,CA,California,8.0,2014.0,-1.0,2013-02,True,False
+2013," Los Angeles-Riverside-Orange County, CA",Mar,221.252,3,2013-03-01,221.35,-0.0004428357829446,CA,CA,California,8.0,2014.0,-1.0,2013-03,True,False
+2013," Los Angeles-Riverside-Orange County, CA",Apr,221.455,4,2013-04-01,221.252,0.0009170851792612,CA,CA,California,8.0,2014.0,-1.0,2013-04,True,False
+2013," Los Angeles-Riverside-Orange County, CA",May,221.431,5,2013-05-01,221.455,-0.000108380034697,CA,CA,California,8.0,2014.0,-1.0,2013-05,True,False
+2013," Los Angeles-Riverside-Orange County, CA",Jun,221.12,6,2013-06-01,221.431,-0.0014054879604641,CA,CA,California,8.0,2014.0,-1.0,2013-06,True,False
+2013," Los Angeles-Riverside-Orange County, CA",Jul,221.236,7,2013-07-01,221.12,0.0005244644705122,CA,CA,California,8.0,2014.0,-1.0,2013-07,True,False
+2013," Los Angeles-Riverside-Orange County, CA",Aug,221.72,8,2013-08-01,221.236,0.0021853195017866,CA,CA,California,8.0,2014.0,-1.0,2013-08,True,False
+2013," Los Angeles-Riverside-Orange County, CA",Sep,222.97,9,2013-09-01,221.72,0.0056219087106752,CA,CA,California,8.0,2014.0,-1.0,2013-09,True,False
+2013," Los Angeles-Riverside-Orange County, CA",Oct,223.823,10,2013-10-01,222.97,0.0038183276656891,CA,CA,California,8.0,2014.0,-1.0,2013-10,True,False
+2013," Los Angeles-Riverside-Orange County, CA",Nov,223.713,11,2013-11-01,223.823,-0.0004915805754848,CA,CA,California,8.0,2014.0,-1.0,2013-11,True,False
+2013," Los Angeles-Riverside-Orange County, CA",Dec,224.448,12,2013-12-01,223.713,0.0032800741652287,CA,CA,California,8.0,2014.0,-1.0,2013-12,True,False
+2014," Los Angeles-Riverside-Orange County, CA",Jan,224.588,1,2014-01-01,224.448,0.000623558042279,CA,CA,California,9.0,2014.0,0.0,2014-01,True,True
+2014," Los Angeles-Riverside-Orange County, CA",Feb,225.305,2,2014-02-01,224.588,0.0031874272640006,CA,CA,California,9.0,2014.0,0.0,2014-02,True,True
+2014," Los Angeles-Riverside-Orange County, CA",Mar,226.581,3,2014-03-01,225.305,0.0056474570638131,CA,CA,California,9.0,2014.0,0.0,2014-03,True,True
+2014," Los Angeles-Riverside-Orange County, CA",Apr,226.503,4,2014-04-01,226.581,-0.0003443070193194,CA,CA,California,9.0,2014.0,0.0,2014-04,True,True
+2014," Los Angeles-Riverside-Orange County, CA",May,227.22,5,2014-05-01,226.503,0.0031605212732719,CA,CA,California,9.0,2014.0,0.0,2014-05,True,True
+2014," Los Angeles-Riverside-Orange County, CA",Jun,228.098,6,2014-06-01,227.22,0.0038566500259706,CA,CA,California,9.0,2014.0,0.0,2014-06,True,True
+2014," Los Angeles-Riverside-Orange County, CA",Jul,228.304,7,2014-07-01,228.098,0.0009027130204906,CA,CA,California,9.0,2014.0,0.0,2014-07,True,True
+2014," Los Angeles-Riverside-Orange County, CA",Aug,229.902,8,2014-08-01,228.304,0.0069750569776134,CA,CA,California,9.0,2014.0,0.0,2014-08,True,True
+2014," Los Angeles-Riverside-Orange County, CA",Sep,230.004,9,2014-09-01,229.902,0.0004435689104829,CA,CA,California,9.0,2014.0,0.0,2014-09,True,True
+2014," Los Angeles-Riverside-Orange County, CA",Oct,230.089,10,2014-10-01,230.004,0.000369490520252,CA,CA,California,9.0,2014.0,0.0,2014-10,True,True
+2014," Los Angeles-Riverside-Orange County, CA",Nov,231.745,11,2014-11-01,230.089,0.0071714386436223,CA,CA,California,9.0,2014.0,0.0,2014-11,True,True
+2014," Los Angeles-Riverside-Orange County, CA",Dec,231.812,12,2014-12-01,231.745,0.0002890690916821,CA,CA,California,9.0,2014.0,0.0,2014-12,True,True
+2015," Los Angeles-Riverside-Orange County, CA",Jan,231.88,1,2015-01-01,231.812,0.0002932981396597,CA,CA,California,9.0,2014.0,1.0,2015-01,True,True
+2015," Los Angeles-Riverside-Orange County, CA",Feb,232.938,2,2015-02-01,231.88,0.0045523272641654,CA,CA,California,9.0,2014.0,1.0,2015-02,True,True
+2015," Los Angeles-Riverside-Orange County, CA",Mar,233.064,3,2015-03-01,232.938,0.0005407702244646,CA,CA,California,9.0,2014.0,1.0,2015-03,True,True
+2015," Los Angeles-Riverside-Orange County, CA",Apr,233.381,4,2015-04-01,233.064,0.0013592172659331,CA,CA,California,9.0,2014.0,1.0,2015-04,True,True
+2015," Los Angeles-Riverside-Orange County, CA",May,233.981,5,2015-05-01,233.381,0.0025676042537883,CA,CA,California,9.0,2014.0,1.0,2015-05,True,True
+2015," Los Angeles-Riverside-Orange County, CA",Jun,233.832,6,2015-06-01,233.981,-0.0006370066887342,CA,CA,California,9.0,2014.0,1.0,2015-06,True,True
+2015," Los Angeles-Riverside-Orange County, CA",Jul,234.295,7,2015-07-01,233.832,0.0019780963327109,CA,CA,California,9.0,2014.0,1.0,2015-07,True,True
+2015," Los Angeles-Riverside-Orange County, CA",Aug,234.608,8,2015-08-01,234.295,0.0013350311108633,CA,CA,California,9.0,2014.0,1.0,2015-08,True,True
+2015," Los Angeles-Riverside-Orange County, CA",Sep,235.732,9,2015-09-01,234.608,0.0047795302960071,CA,CA,California,9.0,2014.0,1.0,2015-09,True,True
+2015," Los Angeles-Riverside-Orange County, CA",Oct,236.232,10,2015-10-01,235.732,0.0021188064642894,CA,CA,California,9.0,2014.0,1.0,2015-10,True,True
+2015," Los Angeles-Riverside-Orange County, CA",Nov,237.921,11,2015-11-01,236.232,0.0071243128014684,CA,CA,California,9.0,2014.0,1.0,2015-11,True,True
+2015," Los Angeles-Riverside-Orange County, CA",Dec,238.404,12,2015-12-01,237.921,0.0020280277774382,CA,CA,California,9.0,2014.0,1.0,2015-12,True,True
+2016," Los Angeles-Riverside-Orange County, CA",Jan,240.923,1,2016-01-01,238.404,0.0105106667903767,CA,CA,California,10.0,2014.0,2.0,2016-01,True,True
+2016," Los Angeles-Riverside-Orange County, CA",Feb,242.695,2,2016-02-01,240.923,0.0073281305903174,CA,CA,California,10.0,2014.0,2.0,2016-02,True,True
+2016," Los Angeles-Riverside-Orange County, CA",Mar,242.309,3,2016-03-01,242.695,-0.0015917397856455,CA,CA,California,10.0,2014.0,2.0,2016-03,True,True
+2016," Los Angeles-Riverside-Orange County, CA",Apr,242.399,4,2016-04-01,242.309,0.0003713576051334,CA,CA,California,10.0,2014.0,2.0,2016-04,True,True
+2016," Los Angeles-Riverside-Orange County, CA",May,242.937,5,2016-05-01,242.399,0.0022170216936885,CA,CA,California,10.0,2014.0,2.0,2016-05,True,True
+2016," Los Angeles-Riverside-Orange County, CA",Jun,243.144,6,2016-06-01,242.937,0.0008517099516884,CA,CA,California,10.0,2014.0,2.0,2016-06,True,True
+2016," Los Angeles-Riverside-Orange County, CA",Jul,243.944,7,2016-07-01,243.144,0.003284830335958,CA,CA,California,10.0,2014.0,2.0,2016-07,True,True
+2016," Los Angeles-Riverside-Orange County, CA",Aug,243.992,8,2016-08-01,243.944,0.0001967471150106,CA,CA,California,10.0,2014.0,2.0,2016-08,True,True
+2016," Los Angeles-Riverside-Orange County, CA",Sep,244.226,9,2016-09-01,243.992,0.0009585882450799,CA,CA,California,10.0,2014.0,2.0,2016-09,True,True
+2016," Los Angeles-Riverside-Orange County, CA",Oct,244.766,10,2016-10-01,244.226,0.0022086259877927,CA,CA,California,10.0,2014.0,2.0,2016-10,True,True
+2016," Los Angeles-Riverside-Orange County, CA",Nov,244.783,11,2016-11-01,244.766,6.945167902205895e-05,CA,CA,California,10.0,2014.0,2.0,2016-11,True,True
+2016," Los Angeles-Riverside-Orange County, CA",Dec,246.083,12,2016-12-01,244.783,0.0052967736179656,CA,CA,California,10.0,2014.0,2.0,2016-12,True,True
+2017," Los Angeles-Riverside-Orange County, CA",Jan,247.162,1,2017-01-01,246.083,0.0043751146839836,CA,CA,California,10.0,2014.0,3.0,2017-01,True,True
+2017," Los Angeles-Riverside-Orange County, CA",Feb,249.263,2,2017-02-01,247.162,0.0084645718669555,CA,CA,California,10.0,2014.0,3.0,2017-02,True,True
+2017," Los Angeles-Riverside-Orange County, CA",Mar,249.274,3,2017-03-01,249.263,4.41291218180595e-05,CA,CA,California,10.0,2014.0,3.0,2017-03,True,True
+2017," Los Angeles-Riverside-Orange County, CA",Apr,251.573,4,2017-04-01,249.274,0.0091805127991912,CA,CA,California,10.0,2014.0,3.0,2017-04,True,True
+2017," Los Angeles-Riverside-Orange County, CA",May,252.373,5,2017-05-01,251.573,0.0031749460141314,CA,CA,California,10.0,2014.0,3.0,2017-05,True,True
+2017," Los Angeles-Riverside-Orange County, CA",Jun,252.4,6,2017-06-01,252.373,0.0001069787806633,CA,CA,California,10.0,2014.0,3.0,2017-06,True,True
+2017," Los Angeles-Riverside-Orange County, CA",Jul,254.81,7,2017-07-01,252.4,0.0095030387286447,CA,CA,California,10.0,2014.0,3.0,2017-07,True,True
+2017," Los Angeles-Riverside-Orange County, CA",Aug,255.075,8,2017-08-01,254.81,0.0010394501656652,CA,CA,California,10.0,2014.0,3.0,2017-08,True,True
+2017," Los Angeles-Riverside-Orange County, CA",Sep,255.15,9,2017-09-01,255.075,0.0002939879486119,CA,CA,California,10.0,2014.0,3.0,2017-09,True,True
+2017," Los Angeles-Riverside-Orange County, CA",Oct,255.903,10,2017-10-01,255.15,0.0029468589164709,CA,CA,California,10.0,2014.0,3.0,2017-10,True,True
+2017," Los Angeles-Riverside-Orange County, CA",Nov,256.297,11,2017-11-01,255.903,0.0015384618419052,CA,CA,California,10.0,2014.0,3.0,2017-11,True,True
+2017," Los Angeles-Riverside-Orange County, CA",Dec,256.623,12,2017-12-01,256.297,0.001271153567405,CA,CA,California,10.0,2014.0,3.0,2017-12,True,True
+2010," Miami-Fort Lauderdale-West Palm Beach, FL",Apr,233.43,4,2010-04-01,232.291,0.0048913502758498,FL,FL,Florida,7.25,2012.0,-2.0,2010-04,True,False
+2010," Miami-Fort Lauderdale-West Palm Beach, FL",Jun,233.555,6,2010-06-01,233.43,0.0005353491139343,FL,FL,Florida,7.25,2012.0,-2.0,2010-06,True,False
+2010," Miami-Fort Lauderdale-West Palm Beach, FL",Aug,232.409,8,2010-08-01,233.555,-0.0049188448490653,FL,FL,Florida,7.25,2012.0,-2.0,2010-08,True,False
+2010," Miami-Fort Lauderdale-West Palm Beach, FL",Oct,232.823,10,2010-10-01,232.409,0.0017797576661973,FL,FL,Florida,7.25,2012.0,-2.0,2010-10,True,False
+2010," Miami-Fort Lauderdale-West Palm Beach, FL",Dec,235.326,12,2010-12-01,232.823,0.0106932786385005,FL,FL,Florida,7.25,2012.0,-2.0,2010-12,True,False
+2011," Miami-Fort Lauderdale-West Palm Beach, FL",Feb,236.91,2,2011-02-01,235.326,0.0067085353110831,FL,FL,Florida,7.25,2012.0,-1.0,2011-02,True,False
+2011," Miami-Fort Lauderdale-West Palm Beach, FL",Apr,238.776,4,2011-04-01,236.91,0.007845551777569,FL,FL,Florida,7.25,2012.0,-1.0,2011-04,True,False
+2011," Miami-Fort Lauderdale-West Palm Beach, FL",Jun,239.832,6,2011-06-01,238.776,0.0044128042724302,FL,FL,Florida,7.25,2012.0,-1.0,2011-06,True,False
+2011," Miami-Fort Lauderdale-West Palm Beach, FL",Aug,240.125,8,2011-08-01,239.832,0.0012209428611225,FL,FL,Florida,7.25,2012.0,-1.0,2011-08,True,False
+2011," Miami-Fort Lauderdale-West Palm Beach, FL",Oct,241.462,10,2011-10-01,240.125,0.0055524897266323,FL,FL,Florida,7.25,2012.0,-1.0,2011-10,True,False
+2011," Miami-Fort Lauderdale-West Palm Beach, FL",Dec,241.791,12,2011-12-01,241.462,0.0013616058289542,FL,FL,Florida,7.25,2012.0,-1.0,2011-12,True,False
+2012," Miami-Fort Lauderdale-West Palm Beach, FL",Feb,241.297,2,2012-02-01,241.791,-0.0020451767470515,FL,FL,Florida,7.67,2012.0,0.0,2012-02,True,True
+2012," Miami-Fort Lauderdale-West Palm Beach, FL",Apr,243.404,4,2012-04-01,241.297,0.0086940743748753,FL,FL,Florida,7.67,2012.0,0.0,2012-04,True,True
+2012," Miami-Fort Lauderdale-West Palm Beach, FL",Jun,247.97,6,2012-06-01,243.404,0.018585156833728,FL,FL,Florida,7.67,2012.0,0.0,2012-06,True,True
+2012," Miami-Fort Lauderdale-West Palm Beach, FL",Aug,248.498,8,2012-08-01,247.97,0.002127026108698,FL,FL,Florida,7.67,2012.0,0.0,2012-08,True,True
+2012," Miami-Fort Lauderdale-West Palm Beach, FL",Oct,247.847,10,2012-10-01,248.498,-0.0026231769164484,FL,FL,Florida,7.67,2012.0,0.0,2012-10,True,True
+2012," Miami-Fort Lauderdale-West Palm Beach, FL",Dec,248.43,12,2012-12-01,247.847,0.0023494954156095,FL,FL,Florida,7.67,2012.0,0.0,2012-12,True,True
+2013," Miami-Fort Lauderdale-West Palm Beach, FL",Feb,249.335,2,2013-02-01,248.43,0.0036362580622864,FL,FL,Florida,7.79,2012.0,1.0,2013-02,True,True
+2013," Miami-Fort Lauderdale-West Palm Beach, FL",Apr,251.538,4,2013-04-01,249.335,0.0087966977896885,FL,FL,Florida,7.79,2012.0,1.0,2013-04,True,True
+2013," Miami-Fort Lauderdale-West Palm Beach, FL",Jun,252.31,6,2013-06-01,251.538,0.0030644186505952,FL,FL,Florida,7.79,2012.0,1.0,2013-06,True,True
+2013," Miami-Fort Lauderdale-West Palm Beach, FL",Aug,253.388,8,2013-08-01,252.31,0.0042634205904628,FL,FL,Florida,7.79,2012.0,1.0,2013-08,True,True
+2013," Miami-Fort Lauderdale-West Palm Beach, FL",Oct,253.376,10,2013-10-01,253.388,-4.735932308630453e-05,FL,FL,Florida,7.79,2012.0,1.0,2013-10,True,True
+2013," Miami-Fort Lauderdale-West Palm Beach, FL",Dec,254.853,12,2013-12-01,253.376,0.0058123568634709,FL,FL,Florida,7.79,2012.0,1.0,2013-12,True,True
+2014," Miami-Fort Lauderdale-West Palm Beach, FL",Feb,254.769,2,2014-02-01,254.853,-0.0003296561010346,FL,FL,Florida,7.93,2012.0,2.0,2014-02,True,True
+2014," Miami-Fort Lauderdale-West Palm Beach, FL",Apr,255.723,4,2014-04-01,254.769,0.0037375751650277,FL,FL,Florida,7.93,2012.0,2.0,2014-04,True,True
+2014," Miami-Fort Lauderdale-West Palm Beach, FL",Jun,256.787,6,2014-06-01,255.723,0.0041521200703273,FL,FL,Florida,7.93,2012.0,2.0,2014-06,True,True
+2014," Miami-Fort Lauderdale-West Palm Beach, FL",Aug,259.576,8,2014-08-01,256.787,0.0108025831517624,FL,FL,Florida,7.93,2012.0,2.0,2014-08,True,True
+2014," Miami-Fort Lauderdale-West Palm Beach, FL",Oct,261.332,10,2014-10-01,259.576,0.0067420989952475,FL,FL,Florida,7.93,2012.0,2.0,2014-10,True,True
+2014," Miami-Fort Lauderdale-West Palm Beach, FL",Dec,263.444,12,2014-12-01,261.332,0.0080491920474194,FL,FL,Florida,7.93,2012.0,2.0,2014-12,True,True
+2015," Miami-Fort Lauderdale-West Palm Beach, FL",Feb,264.127,2,2015-02-01,263.444,0.0025892264039324,FL,FL,Florida,8.05,2012.0,3.0,2015-02,True,True
+2015," Miami-Fort Lauderdale-West Palm Beach, FL",Apr,266.195,4,2015-04-01,264.127,0.0077990748347698,FL,FL,Florida,8.05,2012.0,3.0,2015-04,True,True
+2015," Miami-Fort Lauderdale-West Palm Beach, FL",Jun,266.691,6,2015-06-01,266.195,0.0018615619222011,FL,FL,Florida,8.05,2012.0,3.0,2015-06,True,True
+2015," Miami-Fort Lauderdale-West Palm Beach, FL",Aug,268.354,8,2015-08-01,266.691,0.0062163195814219,FL,FL,Florida,8.05,2012.0,3.0,2015-08,True,True
+2015," Miami-Fort Lauderdale-West Palm Beach, FL",Oct,271.678,10,2015-10-01,268.354,0.0123105370757894,FL,FL,Florida,8.05,2012.0,3.0,2015-10,True,True
+2015," Miami-Fort Lauderdale-West Palm Beach, FL",Dec,270.877,12,2015-12-01,271.678,-0.0029526981852709,FL,FL,Florida,8.05,2012.0,3.0,2015-12,True,True
+2016," Miami-Fort Lauderdale-West Palm Beach, FL",Feb,271.634,2,2016-02-01,270.877,0.0027907286351922,FL,FL,Florida,8.05,2012.0,4.0,2016-02,True,True
+2016," Miami-Fort Lauderdale-West Palm Beach, FL",Apr,274.258,4,2016-04-01,271.634,0.009613697250872,FL,FL,Florida,8.05,2012.0,4.0,2016-04,True,True
+2016," Miami-Fort Lauderdale-West Palm Beach, FL",Jun,274.855,6,2016-06-01,274.258,0.0021744166873567,FL,FL,Florida,8.05,2012.0,4.0,2016-06,True,True
+2016," Miami-Fort Lauderdale-West Palm Beach, FL",Aug,275.274,8,2016-08-01,274.855,0.0015232793799997,FL,FL,Florida,8.05,2012.0,4.0,2016-08,True,True
+2016," Miami-Fort Lauderdale-West Palm Beach, FL",Oct,276.63,10,2016-10-01,275.274,0.0049139079570084,FL,FL,Florida,8.05,2012.0,4.0,2016-10,True,True
+2016," Miami-Fort Lauderdale-West Palm Beach, FL",Dec,277.179,12,2016-12-01,276.63,0.0019826336510817,FL,FL,Florida,8.05,2012.0,4.0,2016-12,True,True
+2017," Miami-Fort Lauderdale-West Palm Beach, FL",Feb,278.124,2,2017-02-01,277.179,0.0034035505381817,FL,FL,Florida,8.1,2012.0,5.0,2017-02,True,True
+2017," Miami-Fort Lauderdale-West Palm Beach, FL",Apr,281.096,4,2017-04-01,278.124,0.0106291905913638,FL,FL,Florida,8.1,2012.0,5.0,2017-04,True,True
+2017," Miami-Fort Lauderdale-West Palm Beach, FL",Jun,281.809,6,2017-06-01,281.096,0.0025332884991584,FL,FL,Florida,8.1,2012.0,5.0,2017-06,True,True
+2017," Miami-Fort Lauderdale-West Palm Beach, FL",Aug,282.953,8,2017-08-01,281.809,0.0040512696133419,FL,FL,Florida,8.1,2012.0,5.0,2017-08,True,True
+2017," Miami-Fort Lauderdale-West Palm Beach, FL",Oct,283.585,10,2017-10-01,282.953,0.0022310957505533,FL,FL,Florida,8.1,2012.0,5.0,2017-10,True,True
+2017," Miami-Fort Lauderdale-West Palm Beach, FL",Dec,283.356,12,2017-12-01,283.585,-0.0008078442464167,FL,FL,Florida,8.1,2012.0,5.0,2017-12,True,True
+2018," Miami-Fort Lauderdale-West Palm Beach, FL",Feb,283.48,2,2018-02-01,283.356,0.0004375163256318,FL,FL,Florida,8.25,2012.0,6.0,2018-02,True,True
+2018," Miami-Fort Lauderdale-West Palm Beach, FL",Apr,286.707,4,2018-04-01,283.48,0.0113192144148177,FL,FL,Florida,8.25,2012.0,6.0,2018-04,True,True
+2018," Miami-Fort Lauderdale-West Palm Beach, FL",Jun,286.872,6,2018-06-01,286.707,0.0005753348869168,FL,FL,Florida,8.25,2012.0,6.0,2018-06,True,True
+2018," Miami-Fort Lauderdale-West Palm Beach, FL",Aug,288.941,8,2018-08-01,286.872,0.0071863917776004,FL,FL,Florida,8.25,2012.0,6.0,2018-08,True,True
+2018," Miami-Fort Lauderdale-West Palm Beach, FL",Oct,285.983,10,2018-10-01,288.941,-0.0102901465276383,FL,FL,Florida,8.25,2012.0,6.0,2018-10,True,True
+2018," Miami-Fort Lauderdale-West Palm Beach, FL",Dec,288.804,12,2018-12-01,285.983,0.0098158888445158,FL,FL,Florida,8.25,2012.0,6.0,2018-12,True,True
+2019," Miami-Fort Lauderdale-West Palm Beach, FL",Feb,289.267,2,2019-02-01,288.804,0.0016018796964578,FL,FL,Florida,8.56,2012.0,7.0,2019-02,True,True
+2019," Miami-Fort Lauderdale-West Palm Beach, FL",Apr,291.096,4,2019-04-01,289.267,0.006302972639963,FL,FL,Florida,8.56,2012.0,7.0,2019-04,True,True
+2019," Miami-Fort Lauderdale-West Palm Beach, FL",Jun,291.321,6,2019-06-01,291.096,0.0007726423205145,FL,FL,Florida,8.56,2012.0,7.0,2019-06,True,True
+2019," Miami-Fort Lauderdale-West Palm Beach, FL",Aug,291.352,8,2019-08-01,291.321,0.0001064061661653,FL,FL,Florida,8.56,2012.0,7.0,2019-08,True,True
+2019," Miami-Fort Lauderdale-West Palm Beach, FL",Oct,292.408,10,2019-10-01,291.352,0.0036179291211047,FL,FL,Florida,8.56,2012.0,7.0,2019-10,True,True
+2019," Miami-Fort Lauderdale-West Palm Beach, FL",Dec,292.916,12,2019-12-01,292.408,0.001735791211531,FL,FL,Florida,8.56,2012.0,7.0,2019-12,True,True
+2010," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Apr,188.48,4,2010-04-01,189.199,-0.0038074707283266,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2010-04,False,False
+2010," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Jun,189.675,6,2010-06-01,188.48,0.006320180760917,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2010-06,False,False
+2010," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Aug,189.203,8,2010-08-01,189.675,-0.0024915684952828,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2010-08,False,False
+2010," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Oct,190.593,10,2010-10-01,189.203,0.0073197516888079,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2010-10,False,False
+2010," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Dec,190.714,12,2010-12-01,190.593,0.0006346592329098,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2010-12,False,False
+2011," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Feb,192.522,2,2011-02-01,190.714,0.0094355092614364,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2011-02,False,False
+2011," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Apr,192.818,4,2011-04-01,192.522,0.0015363059024195,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2011-04,False,False
+2011," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Jun,194.02,6,2011-06-01,192.818,0.0062145077187079,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2011-06,False,False
+2011," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Aug,195.717,8,2011-08-01,194.02,0.0087084917506903,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2011-08,False,False
+2011," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Oct,196.913,10,2011-10-01,195.717,0.0060922685439184,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2011-10,False,False
+2011," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Dec,197.34,12,2011-12-01,196.913,0.0021661226012739,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2011-12,False,False
+2012," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Feb,197.675,2,2012-02-01,197.34,0.0016961385279703,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2012-02,False,False
+2012," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Apr,197.422,4,2012-04-01,197.675,-0.0012806983327164,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2012-04,False,False
+2012," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Jun,198.241,6,2012-06-01,197.422,0.0041398926344733,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2012-06,False,False
+2012," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Aug,198.756,8,2012-08-01,198.241,0.0025944794992698,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2012-08,False,False
+2012," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Oct,198.746,10,2012-10-01,198.756,-5.03142122658673e-05,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2012-10,False,False
+2012," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Dec,199.783,12,2012-12-01,198.746,0.0052041499636752,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2012-12,False,False
+2013," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Feb,201.588,2,2013-02-01,199.783,0.0089942331066508,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2013-02,False,False
+2013," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Apr,201.946,4,2013-04-01,201.588,0.0017743243142938,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2013-04,False,False
+2013," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Jun,202.426,6,2013-06-01,201.946,0.0023740527308762,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2013-06,False,False
+2013," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Aug,203.924,8,2013-08-01,202.426,0.0073729877497346,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2013-08,False,False
+2013," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Oct,204.933,10,2013-10-01,203.924,0.0049357210388079,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2013-10,False,False
+2013," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Dec,205.497,12,2013-12-01,204.933,0.0027483388397939,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2013-12,False,False
+2014," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Feb,206.841,2,2014-02-01,205.497,0.0065189468815551,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2014-02,False,False
+2014," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Apr,206.956,4,2014-04-01,206.841,0.0005558281135957,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2014-04,False,False
+2014," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Jun,208.875,6,2014-06-01,206.956,0.0092297766308231,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2014-06,False,False
+2014," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Aug,209.054,8,2014-08-01,208.875,0.0008566048823857,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2014-08,False,False
+2014," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Oct,209.695,10,2014-10-01,209.054,0.0030615022395918,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2014-10,False,False
+2014," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Dec,210.638,12,2014-12-01,209.695,0.0044869262326727,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2014-12,False,False
+2015," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Feb,209.123,2,2015-02-01,210.638,-0.0072184246670516,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2015-02,False,False
+2015," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Apr,209.85,4,2015-04-01,209.123,0.0034703941764426,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2015-04,False,False
+2015," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Jun,213.688,6,2015-06-01,209.85,0.0181240174826404,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2015-06,False,False
+2015," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Aug,212.245,8,2015-08-01,213.688,-0.0067757394742873,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2015-08,False,False
+2015," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Oct,213.132,10,2015-10-01,212.245,0.0041704242852373,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2015-10,False,False
+2015," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Dec,213.285,12,2015-12-01,213.132,0.0007176074432573,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2015-12,False,False
+2016," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Feb,213.552,2,2016-02-01,213.285,0.0012510632153484,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2016-02,False,False
+2016," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Apr,213.825,4,2016-04-01,213.552,0.0012775607350494,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2016-04,False,False
+2016," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Jun,215.596,6,2016-06-01,213.825,0.0082483625201943,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2016-06,False,False
+2016," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Aug,216.406,8,2016-08-01,215.596,0.0037499870334487,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2016-08,False,False
+2016," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Oct,216.105,10,2016-10-01,216.406,-0.0013918723389423,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2016-10,False,False
+2016," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Dec,216.429,12,2016-12-01,216.105,0.0014981484026694,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2016-12,False,False
+2017," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Feb,217.186,2,2017-02-01,216.429,0.0034915801762256,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2017-02,False,False
+2017," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Apr,218.358,4,2017-04-01,217.186,0.0053817884245059,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2017-04,False,False
+2017," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Jun,218.821,6,2017-06-01,218.358,0.0021181263194369,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2017-06,False,False
+2017," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Aug,220.341,8,2017-08-01,218.821,0.0069223023378279,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2017-08,False,False
+2017," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Oct,220.996,10,2017-10-01,220.341,0.0029682554642311,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2017-10,False,False
+2017," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Dec,221.804,12,2017-12-01,220.996,0.0036495072123114,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2017-12,False,False
+2018," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Feb,221.136,2,2018-02-01,221.804,-0.0030162121570835,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2018-02,False,False
+2018," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Apr,221.48,4,2018-04-01,221.136,0.0015543950930956,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2018-04,False,False
+2018," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Jun,221.195,6,2018-06-01,221.48,-0.0012876265403605,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2018-06,False,False
+2018," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Aug,222.705,8,2018-08-01,221.195,0.0068033603256623,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2018-08,False,False
+2018," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Oct,225.639,10,2018-10-01,222.705,0.0130883512835593,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2018-10,False,False
+2018," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Dec,225.953,12,2018-12-01,225.639,0.0013906360192521,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2018-12,False,False
+2019," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Feb,225.953,2,2019-02-01,225.953,0.0,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2019-02,False,False
+2019," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Apr,226.917,4,2019-04-01,225.953,0.0042572988098505,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2019-04,False,False
+2019," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Jun,227.918,6,2019-06-01,226.917,0.0044016032896463,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2019-06,False,False
+2019," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Aug,229.768,8,2019-08-01,227.918,0.0080841890528216,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2019-08,False,False
+2019," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Oct,231.582,10,2019-10-01,229.768,0.0078639182760156,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2019-10,False,False
+2019," Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Dec,232.978,12,2019-12-01,231.582,0.0060100060357228,PA-NJ-DE-MD,PA,Pennsylvania,7.25,,,2019-12,False,False
+2010,"Atlanta-Sandy Springs-Roswell, GA",Apr,247.393,4,2010-04-01,246.213,0.004781150341933,GA,GA,Georgia,5.15,,,2010-04,False,False
+2010,"Atlanta-Sandy Springs-Roswell, GA",Jun,247.303,6,2010-06-01,247.393,-0.0003638598290383,GA,GA,Georgia,5.15,,,2010-06,False,False
+2010,"Atlanta-Sandy Springs-Roswell, GA",Aug,248.594,8,2010-08-01,247.303,0.0052067381597229,GA,GA,Georgia,5.15,,,2010-08,False,False
+2010,"Atlanta-Sandy Springs-Roswell, GA",Oct,248.756,10,2010-10-01,248.594,0.0006514527223453,GA,GA,Georgia,5.15,,,2010-10,False,False
+2010,"Atlanta-Sandy Springs-Roswell, GA",Dec,249.419,12,2010-12-01,248.756,0.002661716832164,GA,GA,Georgia,5.15,,,2010-12,False,False
+2011,"Atlanta-Sandy Springs-Roswell, GA",Feb,249.549,2,2011-02-01,249.419,0.0005210755116218,GA,GA,Georgia,5.15,,,2011-02,False,False
+2011,"Atlanta-Sandy Springs-Roswell, GA",Apr,249.591,4,2011-04-01,249.549,0.0001682894582648,GA,GA,Georgia,5.15,,,2011-04,False,False
+2011,"Atlanta-Sandy Springs-Roswell, GA",Jun,249.332,6,2011-06-01,249.591,-0.0010382364543852,GA,GA,Georgia,5.15,,,2011-06,False,False
+2011,"Atlanta-Sandy Springs-Roswell, GA",Aug,251.583,8,2011-08-01,249.332,0.0089876132774415,GA,GA,Georgia,5.15,,,2011-08,False,False
+2011,"Atlanta-Sandy Springs-Roswell, GA",Oct,251.586,10,2011-10-01,251.583,1.192442300634866e-05,GA,GA,Georgia,5.15,,,2011-10,False,False
+2011,"Atlanta-Sandy Springs-Roswell, GA",Dec,253.599,12,2011-12-01,251.586,0.0079693999386973,GA,GA,Georgia,5.15,,,2011-12,False,False
+2012,"Atlanta-Sandy Springs-Roswell, GA",Feb,254.458,2,2012-02-01,253.599,0.0033815135645367,GA,GA,Georgia,5.15,,,2012-02,False,False
+2012,"Atlanta-Sandy Springs-Roswell, GA",Apr,255.702,4,2012-04-01,254.458,0.004876911030399,GA,GA,Georgia,5.15,,,2012-04,False,False
+2012,"Atlanta-Sandy Springs-Roswell, GA",Jun,255.834,6,2012-06-01,255.702,0.0005160927204723,GA,GA,Georgia,5.15,,,2012-06,False,False
+2012,"Atlanta-Sandy Springs-Roswell, GA",Aug,256.46,8,2012-08-01,255.834,0.0024439103779307,GA,GA,Georgia,5.15,,,2012-08,False,False
+2012,"Atlanta-Sandy Springs-Roswell, GA",Oct,256.963,10,2012-10-01,256.46,0.0019593986281414,GA,GA,Georgia,5.15,,,2012-10,False,False
+2012,"Atlanta-Sandy Springs-Roswell, GA",Dec,257.661,12,2012-12-01,256.963,0.0027126617803343,GA,GA,Georgia,5.15,,,2012-12,False,False
+2013,"Atlanta-Sandy Springs-Roswell, GA",Feb,256.735,2,2013-02-01,257.661,-0.0036003429275126,GA,GA,Georgia,5.15,,,2013-02,False,False
+2013,"Atlanta-Sandy Springs-Roswell, GA",Apr,256.98,4,2013-04-01,256.735,0.0009538363434016,GA,GA,Georgia,5.15,,,2013-04,False,False
+2013,"Atlanta-Sandy Springs-Roswell, GA",Jun,258.177,6,2013-06-01,256.98,0.0046471353555785,GA,GA,Georgia,5.15,,,2013-06,False,False
+2013,"Atlanta-Sandy Springs-Roswell, GA",Aug,258.523,8,2013-08-01,258.177,0.0013392686344753,GA,GA,Georgia,5.15,,,2013-08,False,False
+2013,"Atlanta-Sandy Springs-Roswell, GA",Oct,260.177,10,2013-10-01,258.523,0.006377503782649,GA,GA,Georgia,5.15,,,2013-10,False,False
+2013,"Atlanta-Sandy Springs-Roswell, GA",Dec,260.534,12,2013-12-01,260.177,0.0013712022827849,GA,GA,Georgia,5.15,,,2013-12,False,False
+2014,"Atlanta-Sandy Springs-Roswell, GA",Feb,260.749,2,2014-02-01,260.534,0.0008248878716221,GA,GA,Georgia,5.15,,,2014-02,False,False
+2014,"Atlanta-Sandy Springs-Roswell, GA",Apr,260.859,4,2014-04-01,260.749,0.0004217726784503,GA,GA,Georgia,5.15,,,2014-04,False,False
+2014,"Atlanta-Sandy Springs-Roswell, GA",Jun,263.364,6,2014-06-01,260.859,0.0095570742478265,GA,GA,Georgia,5.15,,,2014-06,False,False
+2014,"Atlanta-Sandy Springs-Roswell, GA",Aug,263.527,8,2014-08-01,263.364,0.0006187238165011,GA,GA,Georgia,5.15,,,2014-08,False,False
+2014,"Atlanta-Sandy Springs-Roswell, GA",Oct,264.879,10,2014-10-01,263.527,0.0051172884121681,GA,GA,Georgia,5.15,,,2014-10,False,False
+2014,"Atlanta-Sandy Springs-Roswell, GA",Dec,267.895,12,2014-12-01,264.879,0.011321994758525,GA,GA,Georgia,5.15,,,2014-12,False,False
+2015,"Atlanta-Sandy Springs-Roswell, GA",Feb,277.176,2,2015-02-01,267.895,0.0340575707849799,GA,GA,Georgia,5.15,,,2015-02,False,False
+2015,"Atlanta-Sandy Springs-Roswell, GA",Apr,277.454,4,2015-04-01,277.176,0.0010024701991646,GA,GA,Georgia,5.15,,,2015-04,False,False
+2015,"Atlanta-Sandy Springs-Roswell, GA",Jun,277.89,6,2015-06-01,277.454,0.0015701982539848,GA,GA,Georgia,5.15,,,2015-06,False,False
+2015,"Atlanta-Sandy Springs-Roswell, GA",Aug,278.242,8,2015-08-01,277.89,0.0012658866851964,GA,GA,Georgia,5.15,,,2015-08,False,False
+2015,"Atlanta-Sandy Springs-Roswell, GA",Oct,279.518,10,2015-10-01,278.242,0.0045754526178383,GA,GA,Georgia,5.15,,,2015-10,False,False
+2015,"Atlanta-Sandy Springs-Roswell, GA",Dec,279.0,12,2015-12-01,279.518,-0.0018549094157149,GA,GA,Georgia,5.15,,,2015-12,False,False
+2016,"Atlanta-Sandy Springs-Roswell, GA",Feb,279.82,2,2016-02-01,279.0,0.0029347574837741,GA,GA,Georgia,5.15,,,2016-02,False,False
+2016,"Atlanta-Sandy Springs-Roswell, GA",Apr,279.854,4,2016-04-01,279.82,0.000121499301529,GA,GA,Georgia,5.15,,,2016-04,False,False
+2016,"Atlanta-Sandy Springs-Roswell, GA",Jun,282.231,6,2016-06-01,279.854,0.0084578459482305,GA,GA,Georgia,5.15,,,2016-06,False,False
+2016,"Atlanta-Sandy Springs-Roswell, GA",Aug,283.111,8,2016-08-01,282.231,0.0031131623361799,GA,GA,Georgia,5.15,,,2016-08,False,False
+2016,"Atlanta-Sandy Springs-Roswell, GA",Oct,283.511,10,2016-10-01,283.111,0.0014118762294668,GA,GA,Georgia,5.15,,,2016-10,False,False
+2016,"Atlanta-Sandy Springs-Roswell, GA",Dec,285.554,12,2016-12-01,283.511,0.0071802299468455,GA,GA,Georgia,5.15,,,2016-12,False,False
+2017,"Atlanta-Sandy Springs-Roswell, GA",Feb,284.641,2,2017-02-01,285.554,-0.0032024159463697,GA,GA,Georgia,5.15,,,2017-02,False,False
+2017,"Atlanta-Sandy Springs-Roswell, GA",Apr,285.653,4,2017-04-01,284.641,0.0035490503573321,GA,GA,Georgia,5.15,,,2017-04,False,False
+2017,"Atlanta-Sandy Springs-Roswell, GA",Jun,289.026,6,2017-06-01,285.653,0.0117388619853588,GA,GA,Georgia,5.15,,,2017-06,False,False
+2017,"Atlanta-Sandy Springs-Roswell, GA",Aug,289.046,8,2017-08-01,289.026,6.91955327631888e-05,GA,GA,Georgia,5.15,,,2017-08,False,False
+2017,"Atlanta-Sandy Springs-Roswell, GA",Oct,292.714,10,2017-10-01,289.046,0.012610178100739,GA,GA,Georgia,5.15,,,2017-10,False,False
+2017,"Atlanta-Sandy Springs-Roswell, GA",Dec,292.265,12,2017-12-01,292.714,-0.0015350981425781,GA,GA,Georgia,5.15,,,2017-12,False,False
+2018,"Atlanta-Sandy Springs-Roswell, GA",Feb,293.792,2,2018-02-01,292.265,0.0052111090066526,GA,GA,Georgia,5.15,,,2018-02,False,False
+2018,"Atlanta-Sandy Springs-Roswell, GA",Apr,295.328,4,2018-04-01,293.792,0.0052145691218763,GA,GA,Georgia,5.15,,,2018-04,False,False
+2018,"Atlanta-Sandy Springs-Roswell, GA",Jun,295.786,6,2018-06-01,295.328,0.0015496167969297,GA,GA,Georgia,5.15,,,2018-06,False,False
+2018,"Atlanta-Sandy Springs-Roswell, GA",Aug,297.864,8,2018-08-01,295.786,0.0070007866152339,GA,GA,Georgia,5.15,,,2018-08,False,False
+2018,"Atlanta-Sandy Springs-Roswell, GA",Oct,298.048,10,2018-10-01,297.864,0.0006175408645825,GA,GA,Georgia,5.15,,,2018-10,False,False
+2018,"Atlanta-Sandy Springs-Roswell, GA",Dec,298.374,12,2018-12-01,298.048,0.0010931858062432,GA,GA,Georgia,5.15,,,2018-12,False,False
+2019,"Atlanta-Sandy Springs-Roswell, GA",Feb,301.375,2,2019-02-01,298.374,0.0100076033351799,GA,GA,Georgia,5.15,,,2019-02,False,False
+2019,"Atlanta-Sandy Springs-Roswell, GA",Apr,301.309,4,2019-04-01,301.375,-0.0002190202502934,GA,GA,Georgia,5.15,,,2019-04,False,False
+2019,"Atlanta-Sandy Springs-Roswell, GA",Jun,303.623,6,2019-06-01,301.309,0.0076504839767306,GA,GA,Georgia,5.15,,,2019-06,False,False
+2019,"Atlanta-Sandy Springs-Roswell, GA",Aug,306.611,8,2019-08-01,303.623,0.0097930429310082,GA,GA,Georgia,5.15,,,2019-08,False,False
+2019,"Atlanta-Sandy Springs-Roswell, GA",Oct,308.432,10,2019-10-01,306.611,0.0059215544964548,GA,GA,Georgia,5.15,,,2019-10,False,False
+2019,"Atlanta-Sandy Springs-Roswell, GA",Dec,310.304,12,2019-12-01,308.432,0.0060510644669005,GA,GA,Georgia,5.15,,,2019-12,False,False
+2010,"Boston-Cambridge-Newton, MA-NH",Mar,246.679,3,2010-03-01,246.513,0.0006731658513059,MA-NH,MA,Massachusetts,8.0,2015.0,-5.0,2010-03,True,False
+2010,"Boston-Cambridge-Newton, MA-NH",May,246.042,5,2010-05-01,246.679,-0.0025856432134672,MA-NH,MA,Massachusetts,8.0,2015.0,-5.0,2010-05,True,False
+2010,"Boston-Cambridge-Newton, MA-NH",Jul,245.094,7,2010-07-01,246.042,-0.0038604426364106,MA-NH,MA,Massachusetts,8.0,2015.0,-5.0,2010-07,True,False
+2010,"Boston-Cambridge-Newton, MA-NH",Sep,246.319,9,2010-09-01,245.094,0.0049856334180722,MA-NH,MA,Massachusetts,8.0,2015.0,-5.0,2010-09,True,False
+2010,"Boston-Cambridge-Newton, MA-NH",Nov,247.098,11,2010-11-01,246.319,0.0031575752243533,MA-NH,MA,Massachusetts,8.0,2015.0,-5.0,2010-11,True,False
+2011,"Boston-Cambridge-Newton, MA-NH",Jan,250.339,1,2011-01-01,247.098,0.0130309802518153,MA-NH,MA,Massachusetts,8.0,2015.0,-4.0,2011-01,True,False
+2011,"Boston-Cambridge-Newton, MA-NH",Mar,251.046,3,2011-03-01,250.339,0.0028201899482116,MA-NH,MA,Massachusetts,8.0,2015.0,-4.0,2011-03,True,False
+2011,"Boston-Cambridge-Newton, MA-NH",May,253.188,5,2011-05-01,251.046,0.008496106509269,MA-NH,MA,Massachusetts,8.0,2015.0,-4.0,2011-05,True,False
+2011,"Boston-Cambridge-Newton, MA-NH",Jul,255.279,7,2011-07-01,253.188,0.0082247689130099,MA-NH,MA,Massachusetts,8.0,2015.0,-4.0,2011-07,True,False
+2011,"Boston-Cambridge-Newton, MA-NH",Sep,255.909,9,2011-09-01,255.279,0.0024648478405691,MA-NH,MA,Massachusetts,8.0,2015.0,-4.0,2011-09,True,False
+2011,"Boston-Cambridge-Newton, MA-NH",Nov,256.651,11,2011-11-01,255.909,0.0028952728200568,MA-NH,MA,Massachusetts,8.0,2015.0,-4.0,2011-11,True,False
+2012,"Boston-Cambridge-Newton, MA-NH",Jan,257.4,1,2012-01-01,256.651,0.0029141098063991,MA-NH,MA,Massachusetts,8.0,2015.0,-3.0,2012-01,True,False
+2012,"Boston-Cambridge-Newton, MA-NH",Mar,256.447,3,2012-03-01,257.4,-0.0037092795819546,MA-NH,MA,Massachusetts,8.0,2015.0,-3.0,2012-03,True,False
+2012,"Boston-Cambridge-Newton, MA-NH",May,259.674,5,2012-05-01,256.447,0.0125049825588323,MA-NH,MA,Massachusetts,8.0,2015.0,-3.0,2012-05,True,False
+2012,"Boston-Cambridge-Newton, MA-NH",Jul,260.767,7,2012-07-01,259.674,0.0042002901651931,MA-NH,MA,Massachusetts,8.0,2015.0,-3.0,2012-07,True,False
+2012,"Boston-Cambridge-Newton, MA-NH",Sep,262.102,9,2012-09-01,260.767,0.0051064526714643,MA-NH,MA,Massachusetts,8.0,2015.0,-3.0,2012-09,True,False
+2012,"Boston-Cambridge-Newton, MA-NH",Nov,262.073,11,2012-11-01,262.102,-0.0001106500692689,MA-NH,MA,Massachusetts,8.0,2015.0,-3.0,2012-11,True,False
+2013,"Boston-Cambridge-Newton, MA-NH",Jan,263.004,1,2013-01-01,262.073,0.0035461502812896,MA-NH,MA,Massachusetts,8.0,2015.0,-2.0,2013-01,True,False
+2013,"Boston-Cambridge-Newton, MA-NH",Mar,263.316,3,2013-03-01,263.004,0.00118559065415,MA-NH,MA,Massachusetts,8.0,2015.0,-2.0,2013-03,True,False
+2013,"Boston-Cambridge-Newton, MA-NH",May,263.135,5,2013-05-01,263.316,-0.0006876233766552,MA-NH,MA,Massachusetts,8.0,2015.0,-2.0,2013-05,True,False
+2013,"Boston-Cambridge-Newton, MA-NH",Jul,263.767,7,2013-07-01,263.135,0.0023989292243697,MA-NH,MA,Massachusetts,8.0,2015.0,-2.0,2013-07,True,False
+2013,"Boston-Cambridge-Newton, MA-NH",Sep,263.511,9,2013-09-01,263.767,-0.0009710248488081,MA-NH,MA,Massachusetts,8.0,2015.0,-2.0,2013-09,True,False
+2013,"Boston-Cambridge-Newton, MA-NH",Nov,264.089,11,2013-11-01,263.511,0.0021910547052108,MA-NH,MA,Massachusetts,8.0,2015.0,-2.0,2013-11,True,False
+2014,"Boston-Cambridge-Newton, MA-NH",Jan,265.322,1,2014-01-01,264.089,0.0046580151503343,MA-NH,MA,Massachusetts,8.0,2015.0,-1.0,2014-01,True,False
+2014,"Boston-Cambridge-Newton, MA-NH",Mar,265.504,3,2014-03-01,265.322,0.0006857237856907,MA-NH,MA,Massachusetts,8.0,2015.0,-1.0,2014-03,True,False
+2014,"Boston-Cambridge-Newton, MA-NH",May,264.415,5,2014-05-01,265.504,-0.0041100678896519,MA-NH,MA,Massachusetts,8.0,2015.0,-1.0,2014-05,True,False
+2014,"Boston-Cambridge-Newton, MA-NH",Jul,265.821,7,2014-07-01,264.415,0.0053033113380607,MA-NH,MA,Massachusetts,8.0,2015.0,-1.0,2014-07,True,False
+2014,"Boston-Cambridge-Newton, MA-NH",Sep,266.983,9,2014-09-01,265.821,0.0043618360309345,MA-NH,MA,Massachusetts,8.0,2015.0,-1.0,2014-09,True,False
+2014,"Boston-Cambridge-Newton, MA-NH",Nov,266.552,11,2014-11-01,266.983,-0.0016156394379116,MA-NH,MA,Massachusetts,8.0,2015.0,-1.0,2014-11,True,False
+2015,"Boston-Cambridge-Newton, MA-NH",Jan,268.272,1,2015-01-01,266.552,0.0064320446721453,MA-NH,MA,Massachusetts,9.0,2015.0,0.0,2015-01,True,True
+2015,"Boston-Cambridge-Newton, MA-NH",Mar,267.776,3,2015-03-01,268.272,-0.0018505810731577,MA-NH,MA,Massachusetts,9.0,2015.0,0.0,2015-03,True,True
+2015,"Boston-Cambridge-Newton, MA-NH",May,269.653,5,2015-05-01,267.776,0.006985137132152,MA-NH,MA,Massachusetts,9.0,2015.0,0.0,2015-05,True,True
+2015,"Boston-Cambridge-Newton, MA-NH",Jul,273.106,7,2015-07-01,269.653,0.0127240509582451,MA-NH,MA,Massachusetts,9.0,2015.0,0.0,2015-07,True,True
+2015,"Boston-Cambridge-Newton, MA-NH",Sep,274.794,9,2015-09-01,273.106,0.0061617278360008,MA-NH,MA,Massachusetts,9.0,2015.0,0.0,2015-09,True,True
+2015,"Boston-Cambridge-Newton, MA-NH",Nov,275.599,11,2015-11-01,274.794,0.0029251846372035,MA-NH,MA,Massachusetts,9.0,2015.0,0.0,2015-11,True,True
+2016,"Boston-Cambridge-Newton, MA-NH",Jan,278.801,1,2016-01-01,275.599,0.011551354994614,MA-NH,MA,Massachusetts,10.0,2015.0,1.0,2016-01,True,True
+2016,"Boston-Cambridge-Newton, MA-NH",Mar,278.988,3,2016-03-01,278.801,0.0006705044631782,MA-NH,MA,Massachusetts,10.0,2015.0,1.0,2016-03,True,True
+2016,"Boston-Cambridge-Newton, MA-NH",May,279.749,5,2016-05-01,278.988,0.0027240024217611,MA-NH,MA,Massachusetts,10.0,2015.0,1.0,2016-05,True,True
+2016,"Boston-Cambridge-Newton, MA-NH",Jul,281.457,7,2016-07-01,279.749,0.006086910238003,MA-NH,MA,Massachusetts,10.0,2015.0,1.0,2016-07,True,True
+2016,"Boston-Cambridge-Newton, MA-NH",Sep,283.647,9,2016-09-01,281.457,0.0077508244985979,MA-NH,MA,Massachusetts,10.0,2015.0,1.0,2016-09,True,True
+2016,"Boston-Cambridge-Newton, MA-NH",Nov,285.071,11,2016-11-01,283.647,0.0050077647476838,MA-NH,MA,Massachusetts,10.0,2015.0,1.0,2016-11,True,True
+2017,"Boston-Cambridge-Newton, MA-NH",Jan,285.291,1,2017-01-01,285.071,0.0007714399308182,MA-NH,MA,Massachusetts,11.0,2015.0,2.0,2017-01,True,True
+2017,"Boston-Cambridge-Newton, MA-NH",Mar,284.807,3,2017-03-01,285.291,-0.0016979540930961,MA-NH,MA,Massachusetts,11.0,2015.0,2.0,2017-03,True,True
+2017,"Boston-Cambridge-Newton, MA-NH",May,284.485,5,2017-05-01,284.807,-0.0011312297883625,MA-NH,MA,Massachusetts,11.0,2015.0,2.0,2017-05,True,True
+2017,"Boston-Cambridge-Newton, MA-NH",Jul,287.624,7,2017-07-01,284.485,0.0109735435011533,MA-NH,MA,Massachusetts,11.0,2015.0,2.0,2017-07,True,True
+2017,"Boston-Cambridge-Newton, MA-NH",Sep,287.974,9,2017-09-01,287.624,0.0012161266826371,MA-NH,MA,Massachusetts,11.0,2015.0,2.0,2017-09,True,True
+2017,"Boston-Cambridge-Newton, MA-NH",Nov,287.884,11,2017-11-01,287.974,-0.0003125770614724,MA-NH,MA,Massachusetts,11.0,2015.0,2.0,2017-11,True,True
+2018,"Boston-Cambridge-Newton, MA-NH",Jan,291.574,1,2018-01-01,287.884,0.0127362117005018,MA-NH,MA,Massachusetts,11.0,2015.0,3.0,2018-01,True,True
+2018,"Boston-Cambridge-Newton, MA-NH",Mar,291.045,3,2018-03-01,291.574,-0.0018159385305676,MA-NH,MA,Massachusetts,11.0,2015.0,3.0,2018-03,True,True
+2018,"Boston-Cambridge-Newton, MA-NH",May,291.991,5,2018-05-01,291.045,0.0032450854841226,MA-NH,MA,Massachusetts,11.0,2015.0,3.0,2018-05,True,True
+2018,"Boston-Cambridge-Newton, MA-NH",Jul,294.08,7,2018-07-01,291.991,0.0071288592918534,MA-NH,MA,Massachusetts,11.0,2015.0,3.0,2018-07,True,True
+2018,"Boston-Cambridge-Newton, MA-NH",Sep,294.499,9,2018-09-01,294.08,0.0014237683328159,MA-NH,MA,Massachusetts,11.0,2015.0,3.0,2018-09,True,True
+2018,"Boston-Cambridge-Newton, MA-NH",Nov,295.534,11,2018-11-01,294.499,0.0035082819488687,MA-NH,MA,Massachusetts,11.0,2015.0,3.0,2018-11,True,True
+2019,"Boston-Cambridge-Newton, MA-NH",Jan,298.58,1,2019-01-01,295.534,0.0102540141764375,MA-NH,MA,Massachusetts,12.0,2015.0,4.0,2019-01,True,True
+2019,"Boston-Cambridge-Newton, MA-NH",Mar,298.802,3,2019-03-01,298.58,0.0007432430512457,MA-NH,MA,Massachusetts,12.0,2015.0,4.0,2019-03,True,True
+2019,"Boston-Cambridge-Newton, MA-NH",May,297.931,5,2019-05-01,298.802,-0.0029192306058103,MA-NH,MA,Massachusetts,12.0,2015.0,4.0,2019-05,True,True
+2019,"Boston-Cambridge-Newton, MA-NH",Jul,300.065,7,2019-07-01,297.931,0.0071372017831556,MA-NH,MA,Massachusetts,12.0,2015.0,4.0,2019-07,True,True
+2019,"Boston-Cambridge-Newton, MA-NH",Sep,301.568,9,2019-09-01,300.065,0.0049964118549219,MA-NH,MA,Massachusetts,12.0,2015.0,4.0,2019-09,True,True
+2019,"Boston-Cambridge-Newton, MA-NH",Nov,301.331,11,2019-11-01,301.568,-0.0007862013777026,MA-NH,MA,Massachusetts,12.0,2015.0,4.0,2019-11,True,True
+2010,"Cleveland-Akron, OH",Mar,234.027,3,2010-03-01,236.515,-0.0105751375510632,OH,OH,Ohio,7.3,2011.0,-1.0,2010-03,True,False
+2010,"Cleveland-Akron, OH",May,237.741,5,2010-05-01,234.027,0.0157453525026021,OH,OH,Ohio,7.3,2011.0,-1.0,2010-05,True,False
+2010,"Cleveland-Akron, OH",Jul,238.854,7,2010-07-01,237.741,0.0046706407886354,OH,OH,Ohio,7.3,2011.0,-1.0,2010-07,True,False
+2010,"Cleveland-Akron, OH",Sep,240.03,9,2010-09-01,238.854,0.004911428922111,OH,OH,Ohio,7.3,2011.0,-1.0,2010-09,True,False
+2010,"Cleveland-Akron, OH",Nov,241.147,11,2010-11-01,240.03,0.004642790517658,OH,OH,Ohio,7.3,2011.0,-1.0,2010-11,True,False
+2011,"Cleveland-Akron, OH",Jan,241.873,1,2011-01-01,241.147,0.0030060889682097,OH,OH,Ohio,7.4,2011.0,0.0,2011-01,True,True
+2011,"Cleveland-Akron, OH",Mar,242.978,3,2011-03-01,241.873,0.0045581092465765,OH,OH,Ohio,7.4,2011.0,0.0,2011-03,True,True
+2011,"Cleveland-Akron, OH",May,243.982,5,2011-05-01,242.978,0.0041235478176355,OH,OH,Ohio,7.4,2011.0,0.0,2011-05,True,True
+2011,"Cleveland-Akron, OH",Jul,245.414,7,2011-07-01,243.982,0.0058521282840677,OH,OH,Ohio,7.4,2011.0,0.0,2011-07,True,True
+2011,"Cleveland-Akron, OH",Sep,245.768,9,2011-09-01,245.414,0.0014414211485433,OH,OH,Ohio,7.4,2011.0,0.0,2011-09,True,True
+2011,"Cleveland-Akron, OH",Nov,246.392,11,2011-11-01,245.768,0.0025357620869828,OH,OH,Ohio,7.4,2011.0,0.0,2011-11,True,True
+2012,"Cleveland-Akron, OH",Jan,246.707,1,2012-01-01,246.392,0.001277634076926,OH,OH,Ohio,7.7,2011.0,1.0,2012-01,True,True
+2012,"Cleveland-Akron, OH",Mar,250.626,3,2012-03-01,246.707,0.015760390401069,OH,OH,Ohio,7.7,2011.0,1.0,2012-03,True,True
+2012,"Cleveland-Akron, OH",May,252.246,5,2012-05-01,250.626,0.0064430137457396,OH,OH,Ohio,7.7,2011.0,1.0,2012-05,True,True
+2012,"Cleveland-Akron, OH",Jul,254.328,7,2012-07-01,252.246,0.0082199707170937,OH,OH,Ohio,7.7,2011.0,1.0,2012-07,True,True
+2012,"Cleveland-Akron, OH",Sep,254.418,9,2012-09-01,254.328,0.0003538111393073,OH,OH,Ohio,7.7,2011.0,1.0,2012-09,True,True
+2012,"Cleveland-Akron, OH",Nov,255.105,11,2012-11-01,254.418,0.0026966414325348,OH,OH,Ohio,7.7,2011.0,1.0,2012-11,True,True
+2013,"Cleveland-Akron, OH",Jan,257.283,1,2013-01-01,255.105,0.0085014212578933,OH,OH,Ohio,7.85,2011.0,2.0,2013-01,True,True
+2013,"Cleveland-Akron, OH",Mar,255.044,3,2013-03-01,257.283,-0.0087405670772158,OH,OH,Ohio,7.85,2011.0,2.0,2013-03,True,True
+2013,"Cleveland-Akron, OH",May,257.327,5,2013-05-01,255.044,0.0089115703616728,OH,OH,Ohio,7.85,2011.0,2.0,2013-05,True,True
+2013,"Cleveland-Akron, OH",Jul,257.63,7,2013-07-01,257.327,0.0011767974217944,OH,OH,Ohio,7.85,2011.0,2.0,2013-07,True,True
+2013,"Cleveland-Akron, OH",Sep,257.717,9,2013-09-01,257.63,0.0003376365859377,OH,OH,Ohio,7.85,2011.0,2.0,2013-09,True,True
+2013,"Cleveland-Akron, OH",Nov,259.394,11,2013-11-01,257.717,0.0064860576515712,OH,OH,Ohio,7.85,2011.0,2.0,2013-11,True,True
+2014,"Cleveland-Akron, OH",Jan,259.088,1,2014-01-01,259.394,-0.0011803689830252,OH,OH,Ohio,7.95,2011.0,3.0,2014-01,True,True
+2014,"Cleveland-Akron, OH",Mar,261.233,3,2014-03-01,259.088,0.0082449570603113,OH,OH,Ohio,7.95,2011.0,3.0,2014-03,True,True
+2014,"Cleveland-Akron, OH",May,261.625,5,2014-05-01,261.233,0.0014994513747375,OH,OH,Ohio,7.95,2011.0,3.0,2014-05,True,True
+2014,"Cleveland-Akron, OH",Jul,261.157,7,2014-07-01,261.625,-0.0017904217246149,OH,OH,Ohio,7.95,2011.0,3.0,2014-07,True,True
+2014,"Cleveland-Akron, OH",Sep,263.766,9,2014-09-01,261.157,0.0099405874158797,OH,OH,Ohio,7.95,2011.0,3.0,2014-09,True,True
+2014,"Cleveland-Akron, OH",Nov,267.019,11,2014-11-01,263.766,0.0122574704596827,OH,OH,Ohio,7.95,2011.0,3.0,2014-11,True,True
+2015,"Cleveland-Akron, OH",Jan,267.595,1,2015-01-01,267.019,0.0021548265585158,OH,OH,Ohio,8.1,2011.0,4.0,2015-01,True,True
+2015,"Cleveland-Akron, OH",Mar,269.985,3,2015-03-01,267.595,0.0088917584239247,OH,OH,Ohio,8.1,2011.0,4.0,2015-03,True,True
+2015,"Cleveland-Akron, OH",May,270.248,5,2015-05-01,269.985,0.000973654037339,OH,OH,Ohio,8.1,2011.0,4.0,2015-05,True,True
+2015,"Cleveland-Akron, OH",Jul,270.389,7,2015-07-01,270.248,0.0005216069310716,OH,OH,Ohio,8.1,2011.0,4.0,2015-07,True,True
+2015,"Cleveland-Akron, OH",Sep,270.886,9,2015-09-01,270.389,0.0018364053010877,OH,OH,Ohio,8.1,2011.0,4.0,2015-09,True,True
+2015,"Cleveland-Akron, OH",Nov,271.436,11,2015-11-01,270.886,0.0020283159767116,OH,OH,Ohio,8.1,2011.0,4.0,2015-11,True,True
+2016,"Cleveland-Akron, OH",Jan,270.467,1,2016-01-01,271.436,-0.0035762896045223,OH,OH,Ohio,8.1,2011.0,5.0,2016-01,True,True
+2016,"Cleveland-Akron, OH",Mar,275.608,3,2016-03-01,270.467,0.0188294717531691,OH,OH,Ohio,8.1,2011.0,5.0,2016-03,True,True
+2016,"Cleveland-Akron, OH",May,275.377,5,2016-05-01,275.608,-0.0008384983748532,OH,OH,Ohio,8.1,2011.0,5.0,2016-05,True,True
+2016,"Cleveland-Akron, OH",Jul,275.442,7,2016-07-01,275.377,0.0002360121938487,OH,OH,Ohio,8.1,2011.0,5.0,2016-07,True,True
+2016,"Cleveland-Akron, OH",Sep,276.36,9,2016-09-01,275.442,0.0033272835071898,OH,OH,Ohio,8.1,2011.0,5.0,2016-09,True,True
+2016,"Cleveland-Akron, OH",Nov,276.874,11,2016-11-01,276.36,0.0018581654341343,OH,OH,Ohio,8.1,2011.0,5.0,2016-11,True,True
+2017,"Cleveland-Akron, OH",Jan,277.362,1,2017-01-01,276.874,0.0017609831411524,OH,OH,Ohio,8.15,2011.0,6.0,2017-01,True,True
+2017,"Cleveland-Akron, OH",Mar,279.358,3,2017-03-01,277.362,0.007170601208652,OH,OH,Ohio,8.15,2011.0,6.0,2017-03,True,True
+2017,"Cleveland-Akron, OH",May,279.145,5,2017-05-01,279.358,-0.0007627533256826,OH,OH,Ohio,8.15,2011.0,6.0,2017-05,True,True
+2017,"Cleveland-Akron, OH",Jul,278.421,7,2017-07-01,279.145,-0.0025970034288809,OH,OH,Ohio,8.15,2011.0,6.0,2017-07,True,True
+2017,"Cleveland-Akron, OH",Sep,279.83,9,2017-09-01,278.421,0.0050479192762766,OH,OH,Ohio,8.15,2011.0,6.0,2017-09,True,True
+2017,"Cleveland-Akron, OH",Nov,281.509,11,2017-11-01,279.83,0.0059821427232353,OH,OH,Ohio,8.15,2011.0,6.0,2017-11,True,True
+2010,"Dallas-Fort Worth-Arlington, TX",Mar,247.923,3,2010-03-01,248.344,-0.001696667725211,TX,TX,Texas,7.25,,,2010-03,False,False
+2010,"Dallas-Fort Worth-Arlington, TX",May,248.247,5,2010-05-01,247.923,0.0013060041761994,TX,TX,Texas,7.25,,,2010-05,False,False
+2010,"Dallas-Fort Worth-Arlington, TX",Jul,249.234,7,2010-07-01,248.247,0.0039679959436655,TX,TX,Texas,7.25,,,2010-07,False,False
+2010,"Dallas-Fort Worth-Arlington, TX",Sep,250.763,9,2010-09-01,249.234,0.0061160557609838,TX,TX,Texas,7.25,,,2010-09,False,False
+2010,"Dallas-Fort Worth-Arlington, TX",Nov,250.745,11,2010-11-01,250.763,-7.178350099135145e-05,TX,TX,Texas,7.25,,,2010-11,False,False
+2011,"Dallas-Fort Worth-Arlington, TX",Jan,254.269,1,2011-01-01,250.745,0.0139562752696296,TX,TX,Texas,7.25,,,2011-01,False,False
+2011,"Dallas-Fort Worth-Arlington, TX",Mar,255.771,3,2011-03-01,254.269,0.0058897511643216,TX,TX,Texas,7.25,,,2011-03,False,False
+2011,"Dallas-Fort Worth-Arlington, TX",May,255.772,5,2011-05-01,255.771,3.909739747953722e-06,TX,TX,Texas,7.25,,,2011-05,False,False
+2011,"Dallas-Fort Worth-Arlington, TX",Jul,256.966,7,2011-07-01,255.772,0.0046573577860495,TX,TX,Texas,7.25,,,2011-07,False,False
+2011,"Dallas-Fort Worth-Arlington, TX",Sep,258.546,9,2011-09-01,256.966,0.0061298474036526,TX,TX,Texas,7.25,,,2011-09,False,False
+2011,"Dallas-Fort Worth-Arlington, TX",Nov,260.04,11,2011-11-01,258.546,0.005761837509091,TX,TX,Texas,7.25,,,2011-11,False,False
+2012,"Dallas-Fort Worth-Arlington, TX",Jan,260.837,1,2012-01-01,260.04,0.0030602258191114,TX,TX,Texas,7.25,,,2012-01,False,False
+2012,"Dallas-Fort Worth-Arlington, TX",Mar,260.954,3,2012-03-01,260.837,0.0004484554235739,TX,TX,Texas,7.25,,,2012-03,False,False
+2012,"Dallas-Fort Worth-Arlington, TX",May,260.683,5,2012-05-01,260.954,-0.0010390368182511,TX,TX,Texas,7.25,,,2012-05,False,False
+2012,"Dallas-Fort Worth-Arlington, TX",Jul,261.298,7,2012-07-01,260.683,0.0023564086990672,TX,TX,Texas,7.25,,,2012-07,False,False
+2012,"Dallas-Fort Worth-Arlington, TX",Sep,263.812,9,2012-09-01,261.298,0.009575209795674,TX,TX,Texas,7.25,,,2012-09,False,False
+2012,"Dallas-Fort Worth-Arlington, TX",Nov,262.878,11,2012-11-01,263.812,-0.0035466820295111,TX,TX,Texas,7.25,,,2012-11,False,False
+2013,"Dallas-Fort Worth-Arlington, TX",Jan,265.826,1,2013-01-01,262.878,0.0111519131775548,TX,TX,Texas,7.25,,,2013-01,False,False
+2013,"Dallas-Fort Worth-Arlington, TX",Mar,267.83,3,2013-03-01,265.826,0.0075104914778076,TX,TX,Texas,7.25,,,2013-03,False,False
+2013,"Dallas-Fort Worth-Arlington, TX",May,268.345,5,2013-05-01,267.83,0.0019210151848758,TX,TX,Texas,7.25,,,2013-05,False,False
+2013,"Dallas-Fort Worth-Arlington, TX",Jul,269.549,7,2013-07-01,268.345,0.0044767259377769,TX,TX,Texas,7.25,,,2013-07,False,False
+2013,"Dallas-Fort Worth-Arlington, TX",Sep,271.161,9,2013-09-01,269.549,0.005962548411583,TX,TX,Texas,7.25,,,2013-09,False,False
+2013,"Dallas-Fort Worth-Arlington, TX",Nov,271.469,11,2013-11-01,271.161,0.0011352119605509,TX,TX,Texas,7.25,,,2013-11,False,False
+2014,"Dallas-Fort Worth-Arlington, TX",Jan,274.125,1,2014-01-01,271.469,0.0097362543619698,TX,TX,Texas,7.25,,,2014-01,False,False
+2014,"Dallas-Fort Worth-Arlington, TX",Mar,274.057,3,2014-03-01,274.125,-0.0002480927879746,TX,TX,Texas,7.25,,,2014-03,False,False
+2014,"Dallas-Fort Worth-Arlington, TX",May,274.057,5,2014-05-01,274.057,0.0,TX,TX,Texas,7.25,,,2014-05,False,False
+2014,"Dallas-Fort Worth-Arlington, TX",Jul,274.15,7,2014-07-01,274.057,0.0003392878999797,TX,TX,Texas,7.25,,,2014-07,False,False
+2014,"Dallas-Fort Worth-Arlington, TX",Sep,275.215,9,2014-09-01,274.15,0.0038772085376974,TX,TX,Texas,7.25,,,2014-09,False,False
+2014,"Dallas-Fort Worth-Arlington, TX",Nov,278.115,11,2014-11-01,275.215,0.010482086830172,TX,TX,Texas,7.25,,,2014-11,False,False
+2015,"Dallas-Fort Worth-Arlington, TX",Jan,277.723,1,2015-01-01,278.115,-0.0014104831443306,TX,TX,Texas,7.25,,,2015-01,False,False
+2015,"Dallas-Fort Worth-Arlington, TX",Mar,279.67,3,2015-03-01,277.723,0.0069861226056024,TX,TX,Texas,7.25,,,2015-03,False,False
+2015,"Dallas-Fort Worth-Arlington, TX",May,280.837,5,2015-05-01,279.67,0.0041640931737969,TX,TX,Texas,7.25,,,2015-05,False,False
+2015,"Dallas-Fort Worth-Arlington, TX",Jul,281.927,7,2015-07-01,280.837,0.0038737423254993,TX,TX,Texas,7.25,,,2015-07,False,False
+2015,"Dallas-Fort Worth-Arlington, TX",Sep,282.774,9,2015-09-01,281.927,0.0029998198521825,TX,TX,Texas,7.25,,,2015-09,False,False
+2015,"Dallas-Fort Worth-Arlington, TX",Nov,283.639,11,2015-11-01,282.774,0.003054310803078,TX,TX,Texas,7.25,,,2015-11,False,False
+2016,"Dallas-Fort Worth-Arlington, TX",Jan,285.73,1,2016-01-01,283.639,0.0073450061405697,TX,TX,Texas,7.25,,,2016-01,False,False
+2016,"Dallas-Fort Worth-Arlington, TX",Mar,285.666,3,2016-03-01,285.73,-0.0002240127696646,TX,TX,Texas,7.25,,,2016-03,False,False
+2016,"Dallas-Fort Worth-Arlington, TX",May,286.545,5,2016-05-01,285.666,0.0030722956790647,TX,TX,Texas,7.25,,,2016-05,False,False
+2016,"Dallas-Fort Worth-Arlington, TX",Jul,286.871,7,2016-07-01,286.545,0.0011370454787549,TX,TX,Texas,7.25,,,2016-07,False,False
+2016,"Dallas-Fort Worth-Arlington, TX",Sep,288.825,9,2016-09-01,286.871,0.0067883310066019,TX,TX,Texas,7.25,,,2016-09,False,False
+2016,"Dallas-Fort Worth-Arlington, TX",Nov,289.219,11,2016-11-01,288.825,0.0013632182360385,TX,TX,Texas,7.25,,,2016-11,False,False
+2017,"Dallas-Fort Worth-Arlington, TX",Jan,289.821,1,2017-01-01,289.219,0.0020793044242051,TX,TX,Texas,7.25,,,2017-01,False,False
+2017,"Dallas-Fort Worth-Arlington, TX",Mar,291.101,3,2017-03-01,289.821,0.0044067949619712,TX,TX,Texas,7.25,,,2017-03,False,False
+2017,"Dallas-Fort Worth-Arlington, TX",May,291.069,5,2017-05-01,291.101,-0.0001099335246825,TX,TX,Texas,7.25,,,2017-05,False,False
+2017,"Dallas-Fort Worth-Arlington, TX",Jul,291.832,7,2017-07-01,291.069,0.002617941762927,TX,TX,Texas,7.25,,,2017-07,False,False
+2017,"Dallas-Fort Worth-Arlington, TX",Sep,294.53,9,2017-09-01,291.832,0.0092025712461074,TX,TX,Texas,7.25,,,2017-09,False,False
+2017,"Dallas-Fort Worth-Arlington, TX",Nov,295.192,11,2017-11-01,294.53,0.002245126612447,TX,TX,Texas,7.25,,,2017-11,False,False
+2018,"Dallas-Fort Worth-Arlington, TX",Jan,297.506,1,2018-01-01,295.192,0.0078084007614425,TX,TX,Texas,7.25,,,2018-01,False,False
+2018,"Dallas-Fort Worth-Arlington, TX",Mar,297.648,3,2018-03-01,297.506,0.0004771874260933,TX,TX,Texas,7.25,,,2018-03,False,False
+2018,"Dallas-Fort Worth-Arlington, TX",May,297.793,5,2018-05-01,297.648,0.0004870339894837,TX,TX,Texas,7.25,,,2018-05,False,False
+2018,"Dallas-Fort Worth-Arlington, TX",Jul,299.482,7,2018-07-01,297.793,0.0056557013173561,TX,TX,Texas,7.25,,,2018-07,False,False
+2018,"Dallas-Fort Worth-Arlington, TX",Sep,300.428,9,2018-09-01,299.482,0.003153809018408,TX,TX,Texas,7.25,,,2018-09,False,False
+2018,"Dallas-Fort Worth-Arlington, TX",Nov,302.492,11,2018-11-01,300.428,0.0068467062393153,TX,TX,Texas,7.25,,,2018-11,False,False
+2019,"Dallas-Fort Worth-Arlington, TX",Jan,308.627,1,2019-01-01,302.492,0.0200785971605705,TX,TX,Texas,7.25,,,2019-01,False,False
+2019,"Dallas-Fort Worth-Arlington, TX",Mar,310.134,3,2019-03-01,308.627,0.0048710341463387,TX,TX,Texas,7.25,,,2019-03,False,False
+2019,"Dallas-Fort Worth-Arlington, TX",May,312.85,5,2019-05-01,310.134,0.0087193802972684,TX,TX,Texas,7.25,,,2019-05,False,False
+2019,"Dallas-Fort Worth-Arlington, TX",Jul,313.411,7,2019-07-01,312.85,0.0017915857767194,TX,TX,Texas,7.25,,,2019-07,False,False
+2019,"Dallas-Fort Worth-Arlington, TX",Sep,315.868,9,2019-09-01,313.411,0.0078089765768947,TX,TX,Texas,7.25,,,2019-09,False,False
+2019,"Dallas-Fort Worth-Arlington, TX",Nov,316.334,11,2019-11-01,315.868,0.0014742126231697,TX,TX,Texas,7.25,,,2019-11,False,False
+2010,"Detroit-Warren-Dearborn, MI",Apr,206.96,4,2010-04-01,206.406,0.0026804349254421,MI,MI,Michigan,7.4,2014.0,-4.0,2010-04,True,False
+2010,"Detroit-Warren-Dearborn, MI",Jun,206.369,6,2010-06-01,206.96,-0.0028597093490336,MI,MI,Michigan,7.4,2014.0,-4.0,2010-06,True,False
+2010,"Detroit-Warren-Dearborn, MI",Aug,208.845,8,2010-08-01,206.369,0.0119265215006185,MI,MI,Michigan,7.4,2014.0,-4.0,2010-08,True,False
+2010,"Detroit-Warren-Dearborn, MI",Oct,210.411,10,2010-10-01,208.845,0.0074704108363938,MI,MI,Michigan,7.4,2014.0,-4.0,2010-10,True,False
+2010,"Detroit-Warren-Dearborn, MI",Dec,210.878,12,2010-12-01,210.411,0.0022170063366475,MI,MI,Michigan,7.4,2014.0,-4.0,2010-12,True,False
+2011,"Detroit-Warren-Dearborn, MI",Feb,210.768,2,2011-02-01,210.878,-0.0005217647149287,MI,MI,Michigan,7.4,2014.0,-3.0,2011-02,True,False
+2011,"Detroit-Warren-Dearborn, MI",Apr,212.527,4,2011-04-01,210.768,0.0083110366292409,MI,MI,Michigan,7.4,2014.0,-3.0,2011-04,True,False
+2011,"Detroit-Warren-Dearborn, MI",Jun,213.818,6,2011-06-01,212.527,0.0060561467629369,MI,MI,Michigan,7.4,2014.0,-3.0,2011-06,True,False
+2011,"Detroit-Warren-Dearborn, MI",Aug,216.429,8,2011-08-01,213.818,0.012137363204566,MI,MI,Michigan,7.4,2014.0,-3.0,2011-08,True,False
+2011,"Detroit-Warren-Dearborn, MI",Oct,217.503,10,2011-10-01,216.429,0.0049500944528473,MI,MI,Michigan,7.4,2014.0,-3.0,2011-10,True,False
+2011,"Detroit-Warren-Dearborn, MI",Dec,218.563,12,2011-12-01,217.503,0.004861658959065,MI,MI,Michigan,7.4,2014.0,-3.0,2011-12,True,False
+2012,"Detroit-Warren-Dearborn, MI",Feb,217.249,2,2012-02-01,218.563,-0.0060301413531647,MI,MI,Michigan,7.4,2014.0,-2.0,2012-02,True,False
+2012,"Detroit-Warren-Dearborn, MI",Apr,218.235,4,2012-04-01,217.249,0.0045283026924982,MI,MI,Michigan,7.4,2014.0,-2.0,2012-04,True,False
+2012,"Detroit-Warren-Dearborn, MI",Jun,218.073,6,2012-06-01,218.235,-0.0007425947149464,MI,MI,Michigan,7.4,2014.0,-2.0,2012-06,True,False
+2012,"Detroit-Warren-Dearborn, MI",Aug,217.952,8,2012-08-01,218.073,-0.0005550140616072,MI,MI,Michigan,7.4,2014.0,-2.0,2012-08,True,False
+2012,"Detroit-Warren-Dearborn, MI",Oct,218.322,10,2012-10-01,217.952,0.0016961821640002,MI,MI,Michigan,7.4,2014.0,-2.0,2012-10,True,False
+2012,"Detroit-Warren-Dearborn, MI",Dec,219.089,12,2012-12-01,218.322,0.0035070027325119,MI,MI,Michigan,7.4,2014.0,-2.0,2012-12,True,False
+2013,"Detroit-Warren-Dearborn, MI",Feb,218.517,2,2013-02-01,219.089,-0.0026142252426257,MI,MI,Michigan,7.4,2014.0,-1.0,2013-02,True,False
+2013,"Detroit-Warren-Dearborn, MI",Apr,221.298,4,2013-04-01,218.517,0.0126463947977226,MI,MI,Michigan,7.4,2014.0,-1.0,2013-04,True,False
+2013,"Detroit-Warren-Dearborn, MI",Jun,222.895,6,2013-06-01,221.298,0.0071905990460452,MI,MI,Michigan,7.4,2014.0,-1.0,2013-06,True,False
+2013,"Detroit-Warren-Dearborn, MI",Aug,222.971,8,2013-08-01,222.895,0.0003409096039437,MI,MI,Michigan,7.4,2014.0,-1.0,2013-08,True,False
+2013,"Detroit-Warren-Dearborn, MI",Oct,224.105,10,2013-10-01,222.971,0.0050729738655732,MI,MI,Michigan,7.4,2014.0,-1.0,2013-10,True,False
+2013,"Detroit-Warren-Dearborn, MI",Dec,224.936,12,2013-12-01,224.105,0.0037012252719028,MI,MI,Michigan,7.4,2014.0,-1.0,2013-12,True,False
+2014,"Detroit-Warren-Dearborn, MI",Feb,225.546,2,2014-02-01,224.936,0.0027082119722097,MI,MI,Michigan,8.15,2014.0,0.0,2014-02,True,True
+2014,"Detroit-Warren-Dearborn, MI",Apr,227.335,4,2014-04-01,225.546,0.0079005712565853,MI,MI,Michigan,8.15,2014.0,0.0,2014-04,True,True
+2014,"Detroit-Warren-Dearborn, MI",Jun,226.584,6,2014-06-01,227.335,-0.0033089634284522,MI,MI,Michigan,8.15,2014.0,0.0,2014-06,True,True
+2014,"Detroit-Warren-Dearborn, MI",Aug,228.343,8,2014-08-01,226.584,0.0077331473660811,MI,MI,Michigan,8.15,2014.0,0.0,2014-08,True,True
+2014,"Detroit-Warren-Dearborn, MI",Oct,229.198,10,2014-10-01,228.343,0.0037373743346167,MI,MI,Michigan,8.15,2014.0,0.0,2014-10,True,True
+2014,"Detroit-Warren-Dearborn, MI",Dec,234.188,12,2014-12-01,229.198,0.0215379527939703,MI,MI,Michigan,8.15,2014.0,0.0,2014-12,True,True
+2015,"Detroit-Warren-Dearborn, MI",Feb,232.147,2,2015-02-01,234.188,-0.0087534198898628,MI,MI,Michigan,8.15,2014.0,1.0,2015-02,True,True
+2015,"Detroit-Warren-Dearborn, MI",Apr,235.887,4,2015-04-01,232.147,0.0159820850953416,MI,MI,Michigan,8.15,2014.0,1.0,2015-04,True,True
+2015,"Detroit-Warren-Dearborn, MI",Jun,232.634,6,2015-06-01,235.887,-0.0138864737075046,MI,MI,Michigan,8.15,2014.0,1.0,2015-06,True,True
+2015,"Detroit-Warren-Dearborn, MI",Aug,236.261,8,2015-08-01,232.634,0.0154707230455235,MI,MI,Michigan,8.15,2014.0,1.0,2015-08,True,True
+2015,"Detroit-Warren-Dearborn, MI",Oct,236.714,10,2015-10-01,236.261,0.0019155352334268,MI,MI,Michigan,8.15,2014.0,1.0,2015-10,True,True
+2015,"Detroit-Warren-Dearborn, MI",Dec,233.846,12,2015-12-01,236.714,-0.0121898823261394,MI,MI,Michigan,8.15,2014.0,1.0,2015-12,True,True
+2016,"Detroit-Warren-Dearborn, MI",Feb,234.834,2,2016-02-01,233.846,0.0042161025156497,MI,MI,Michigan,8.5,2014.0,2.0,2016-02,True,True
+2016,"Detroit-Warren-Dearborn, MI",Apr,238.998,4,2016-04-01,234.834,0.0175763021362325,MI,MI,Michigan,8.5,2014.0,2.0,2016-04,True,True
+2016,"Detroit-Warren-Dearborn, MI",Jun,235.789,6,2016-06-01,238.998,-0.0135178463836593,MI,MI,Michigan,8.5,2014.0,2.0,2016-06,True,True
+2016,"Detroit-Warren-Dearborn, MI",Aug,236.124,8,2016-08-01,235.789,0.0014197534557078,MI,MI,Michigan,8.5,2014.0,2.0,2016-08,True,True
+2016,"Detroit-Warren-Dearborn, MI",Oct,236.197,10,2016-10-01,236.124,0.0003091118141318,MI,MI,Michigan,8.5,2014.0,2.0,2016-10,True,True
+2016,"Detroit-Warren-Dearborn, MI",Dec,236.115,12,2016-12-01,236.197,-0.0003472281069463,MI,MI,Michigan,8.5,2014.0,2.0,2016-12,True,True
+2017,"Detroit-Warren-Dearborn, MI",Feb,239.239,2,2017-02-01,236.115,0.0131440777897005,MI,MI,Michigan,8.9,2014.0,3.0,2017-02,True,True
+2017,"Detroit-Warren-Dearborn, MI",Apr,239.19,4,2017-04-01,239.239,-0.000204837082081,MI,MI,Michigan,8.9,2014.0,3.0,2017-04,True,True
+2017,"Detroit-Warren-Dearborn, MI",Jun,237.816,6,2017-06-01,239.19,-0.0057609497578052,MI,MI,Michigan,8.9,2014.0,3.0,2017-06,True,True
+2017,"Detroit-Warren-Dearborn, MI",Aug,241.236,8,2017-08-01,237.816,0.0142784420224355,MI,MI,Michigan,8.9,2014.0,3.0,2017-08,True,True
+2017,"Detroit-Warren-Dearborn, MI",Oct,243.15,10,2017-10-01,241.236,0.007902829402651,MI,MI,Michigan,8.9,2014.0,3.0,2017-10,True,True
+2017,"Detroit-Warren-Dearborn, MI",Dec,244.998,12,2017-12-01,243.15,0.0075715103963061,MI,MI,Michigan,8.9,2014.0,3.0,2017-12,True,True
+2018,"Detroit-Warren-Dearborn, MI",Feb,245.947,2,2018-02-01,244.998,0.0038660183197176,MI,MI,Michigan,9.25,2014.0,4.0,2018-02,True,True
+2018,"Detroit-Warren-Dearborn, MI",Apr,246.014,4,2018-04-01,245.947,0.0002723793163053,MI,MI,Michigan,9.25,2014.0,4.0,2018-04,True,True
+2018,"Detroit-Warren-Dearborn, MI",Jun,245.336,6,2018-06-01,246.014,-0.0027597453152132,MI,MI,Michigan,9.25,2014.0,4.0,2018-06,True,True
+2018,"Detroit-Warren-Dearborn, MI",Aug,248.914,8,2018-08-01,245.336,0.014478755713756,MI,MI,Michigan,9.25,2014.0,4.0,2018-08,True,True
+2018,"Detroit-Warren-Dearborn, MI",Oct,245.172,10,2018-10-01,248.914,-0.0151474502349913,MI,MI,Michigan,9.25,2014.0,4.0,2018-10,True,True
+2018,"Detroit-Warren-Dearborn, MI",Dec,244.709,12,2018-12-01,245.172,-0.0018902555431248,MI,MI,Michigan,9.25,2014.0,4.0,2018-12,True,True
+2019,"Detroit-Warren-Dearborn, MI",Feb,247.397,2,2019-02-01,244.709,0.0109245842707546,MI,MI,Michigan,9.65,2014.0,5.0,2019-02,True,True
+2019,"Detroit-Warren-Dearborn, MI",Apr,248.07,4,2019-04-01,247.397,0.0027166306288801,MI,MI,Michigan,9.65,2014.0,5.0,2019-04,True,True
+2019,"Detroit-Warren-Dearborn, MI",Jun,247.963,6,2019-06-01,248.07,-0.0004314229160549,MI,MI,Michigan,9.65,2014.0,5.0,2019-06,True,True
+2019,"Detroit-Warren-Dearborn, MI",Aug,250.704,8,2019-08-01,247.963,0.0109934188759224,MI,MI,Michigan,9.65,2014.0,5.0,2019-08,True,True
+2019,"Detroit-Warren-Dearborn, MI",Oct,252.514,10,2019-10-01,250.704,0.0071937323608688,MI,MI,Michigan,9.65,2014.0,5.0,2019-10,True,True
+2019,"Detroit-Warren-Dearborn, MI",Dec,255.727,12,2019-12-01,252.514,0.0126437764909255,MI,MI,Michigan,9.65,2014.0,5.0,2019-12,True,True
+2010,"Los Angeles-Long Beach-Anaheim, CA",Feb,207.954,2,2010-02-01,208.057,-0.0004951792241296,CA,CA,California,8.0,2014.0,-4.0,2010-02,True,False
+2010,"Los Angeles-Long Beach-Anaheim, CA",Mar,207.42,3,2010-03-01,207.954,-0.002571178235458,CA,CA,California,8.0,2014.0,-4.0,2010-03,True,False
+2010,"Los Angeles-Long Beach-Anaheim, CA",Apr,208.794,4,2010-04-01,207.42,0.0066023968018349,CA,CA,California,8.0,2014.0,-4.0,2010-04,True,False
+2010,"Los Angeles-Long Beach-Anaheim, CA",May,208.585,5,2010-05-01,208.794,-0.0010014879400666,CA,CA,California,8.0,2014.0,-4.0,2010-05,True,False
+2010,"Los Angeles-Long Beach-Anaheim, CA",Jun,208.623,6,2010-06-01,208.585,0.0001821633339016,CA,CA,California,8.0,2014.0,-4.0,2010-06,True,False
+2010,"Los Angeles-Long Beach-Anaheim, CA",Jul,209.07,7,2010-07-01,208.623,0.0021403287612793,CA,CA,California,8.0,2014.0,-4.0,2010-07,True,False
+2010,"Los Angeles-Long Beach-Anaheim, CA",Aug,209.695,8,2010-08-01,209.07,0.0029849699189981,CA,CA,California,8.0,2014.0,-4.0,2010-08,True,False
+2010,"Los Angeles-Long Beach-Anaheim, CA",Sep,211.203,9,2010-09-01,209.695,0.0071656622391413,CA,CA,California,8.0,2014.0,-4.0,2010-09,True,False
+2010,"Los Angeles-Long Beach-Anaheim, CA",Oct,211.921,10,2010-10-01,211.203,0.003393807437801,CA,CA,California,8.0,2014.0,-4.0,2010-10,True,False
+2010,"Los Angeles-Long Beach-Anaheim, CA",Nov,212.121,11,2010-11-01,211.921,0.0009433028559922,CA,CA,California,8.0,2014.0,-4.0,2010-11,True,False
+2010,"Los Angeles-Long Beach-Anaheim, CA",Dec,212.317,12,2010-12-01,212.121,0.0009235742979285,CA,CA,California,8.0,2014.0,-4.0,2010-12,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",Jan,212.225,1,2011-01-01,212.317,-0.0004334082443673,CA,CA,California,8.0,2014.0,-3.0,2011-01,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",Feb,211.782,2,2011-02-01,212.225,-0.00208958890392,CA,CA,California,8.0,2014.0,-3.0,2011-02,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",Mar,213.995,3,2011-03-01,211.782,0.010395206542805,CA,CA,California,8.0,2014.0,-3.0,2011-03,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",Apr,214.816,4,2011-04-01,213.995,0.0038291974934248,CA,CA,California,8.0,2014.0,-3.0,2011-04,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",May,215.908,5,2011-05-01,214.816,0.005070543269686,CA,CA,California,8.0,2014.0,-3.0,2011-05,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",Jun,216.969,6,2011-06-01,215.908,0.0049020951665212,CA,CA,California,8.0,2014.0,-3.0,2011-06,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",Jul,215.243,7,2011-07-01,216.969,-0.0079868637387088,CA,CA,California,8.0,2014.0,-3.0,2011-07,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",Aug,215.239,8,2011-08-01,215.243,-1.858381999753078e-05,CA,CA,California,8.0,2014.0,-3.0,2011-08,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",Sep,214.94,9,2011-09-01,215.239,-0.0013901192208347,CA,CA,California,8.0,2014.0,-3.0,2011-09,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",Oct,215.982,10,2011-10-01,214.94,0.0048361514654091,CA,CA,California,8.0,2014.0,-3.0,2011-10,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",Nov,217.167,11,2011-11-01,215.982,0.0054715719366118,CA,CA,California,8.0,2014.0,-3.0,2011-11,True,False
+2011,"Los Angeles-Long Beach-Anaheim, CA",Dec,217.578,12,2011-12-01,217.167,0.0018907641143357,CA,CA,California,8.0,2014.0,-3.0,2011-12,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",Jan,218.288,1,2012-01-01,217.578,0.0032578848911537,CA,CA,California,8.0,2014.0,-2.0,2012-01,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",Feb,219.058,2,2012-02-01,218.288,0.0035212431146609,CA,CA,California,8.0,2014.0,-2.0,2012-02,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",Mar,219.384,3,2012-03-01,219.058,0.0014870840844478,CA,CA,California,8.0,2014.0,-2.0,2012-03,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",Apr,219.67,4,2012-04-01,219.384,0.0013028012064673,CA,CA,California,8.0,2014.0,-2.0,2012-04,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",May,220.409,5,2012-05-01,219.67,0.0033584910646808,CA,CA,California,8.0,2014.0,-2.0,2012-05,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",Jun,220.56,6,2012-06-01,220.409,0.0006848554247662,CA,CA,California,8.0,2014.0,-2.0,2012-06,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",Jul,220.567,7,2012-07-01,220.56,3.173689209923225e-05,CA,CA,California,8.0,2014.0,-2.0,2012-07,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",Aug,221.312,8,2012-08-01,220.567,0.0033719670131304,CA,CA,California,8.0,2014.0,-2.0,2012-08,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",Sep,221.553,9,2012-09-01,221.312,0.0010883678944582,CA,CA,California,8.0,2014.0,-2.0,2012-09,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",Oct,222.051,10,2012-10-01,221.553,0.0022452467029463,CA,CA,California,8.0,2014.0,-2.0,2012-10,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",Nov,222.271,11,2012-11-01,222.051,0.0009902729010873,CA,CA,California,8.0,2014.0,-2.0,2012-11,True,False
+2012,"Los Angeles-Long Beach-Anaheim, CA",Dec,222.386,12,2012-12-01,222.271,0.0005172526354648,CA,CA,California,8.0,2014.0,-2.0,2012-12,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",Jan,222.995,1,2013-01-01,222.386,0.0027347389293614,CA,CA,California,8.0,2014.0,-1.0,2013-01,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",Feb,221.35,2,2013-02-01,222.995,-0.0074041905059392,CA,CA,California,8.0,2014.0,-1.0,2013-02,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",Mar,221.252,3,2013-03-01,221.35,-0.0004428357829446,CA,CA,California,8.0,2014.0,-1.0,2013-03,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",Apr,221.455,4,2013-04-01,221.252,0.0009170851792612,CA,CA,California,8.0,2014.0,-1.0,2013-04,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",May,221.431,5,2013-05-01,221.455,-0.000108380034697,CA,CA,California,8.0,2014.0,-1.0,2013-05,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",Jun,221.12,6,2013-06-01,221.431,-0.0014054879604641,CA,CA,California,8.0,2014.0,-1.0,2013-06,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",Jul,221.236,7,2013-07-01,221.12,0.0005244644705122,CA,CA,California,8.0,2014.0,-1.0,2013-07,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",Aug,221.72,8,2013-08-01,221.236,0.0021853195017866,CA,CA,California,8.0,2014.0,-1.0,2013-08,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",Sep,222.97,9,2013-09-01,221.72,0.0056219087106752,CA,CA,California,8.0,2014.0,-1.0,2013-09,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",Oct,223.823,10,2013-10-01,222.97,0.0038183276656891,CA,CA,California,8.0,2014.0,-1.0,2013-10,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",Nov,223.713,11,2013-11-01,223.823,-0.0004915805754848,CA,CA,California,8.0,2014.0,-1.0,2013-11,True,False
+2013,"Los Angeles-Long Beach-Anaheim, CA",Dec,224.448,12,2013-12-01,223.713,0.0032800741652287,CA,CA,California,8.0,2014.0,-1.0,2013-12,True,False
+2014,"Los Angeles-Long Beach-Anaheim, CA",Jan,224.588,1,2014-01-01,224.448,0.000623558042279,CA,CA,California,9.0,2014.0,0.0,2014-01,True,True
+2014,"Los Angeles-Long Beach-Anaheim, CA",Feb,225.305,2,2014-02-01,224.588,0.0031874272640006,CA,CA,California,9.0,2014.0,0.0,2014-02,True,True
+2014,"Los Angeles-Long Beach-Anaheim, CA",Mar,226.581,3,2014-03-01,225.305,0.0056474570638131,CA,CA,California,9.0,2014.0,0.0,2014-03,True,True
+2014,"Los Angeles-Long Beach-Anaheim, CA",Apr,226.503,4,2014-04-01,226.581,-0.0003443070193194,CA,CA,California,9.0,2014.0,0.0,2014-04,True,True
+2014,"Los Angeles-Long Beach-Anaheim, CA",May,227.22,5,2014-05-01,226.503,0.0031605212732719,CA,CA,California,9.0,2014.0,0.0,2014-05,True,True
+2014,"Los Angeles-Long Beach-Anaheim, CA",Jun,228.098,6,2014-06-01,227.22,0.0038566500259706,CA,CA,California,9.0,2014.0,0.0,2014-06,True,True
+2014,"Los Angeles-Long Beach-Anaheim, CA",Jul,228.304,7,2014-07-01,228.098,0.0009027130204906,CA,CA,California,9.0,2014.0,0.0,2014-07,True,True
+2014,"Los Angeles-Long Beach-Anaheim, CA",Aug,229.902,8,2014-08-01,228.304,0.0069750569776134,CA,CA,California,9.0,2014.0,0.0,2014-08,True,True
+2014,"Los Angeles-Long Beach-Anaheim, CA",Sep,230.004,9,2014-09-01,229.902,0.0004435689104829,CA,CA,California,9.0,2014.0,0.0,2014-09,True,True
+2014,"Los Angeles-Long Beach-Anaheim, CA",Oct,230.089,10,2014-10-01,230.004,0.000369490520252,CA,CA,California,9.0,2014.0,0.0,2014-10,True,True
+2014,"Los Angeles-Long Beach-Anaheim, CA",Nov,231.745,11,2014-11-01,230.089,0.0071714386436223,CA,CA,California,9.0,2014.0,0.0,2014-11,True,True
+2014,"Los Angeles-Long Beach-Anaheim, CA",Dec,231.812,12,2014-12-01,231.745,0.0002890690916821,CA,CA,California,9.0,2014.0,0.0,2014-12,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",Jan,231.88,1,2015-01-01,231.812,0.0002932981396597,CA,CA,California,9.0,2014.0,1.0,2015-01,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",Feb,232.938,2,2015-02-01,231.88,0.0045523272641654,CA,CA,California,9.0,2014.0,1.0,2015-02,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",Mar,233.064,3,2015-03-01,232.938,0.0005407702244646,CA,CA,California,9.0,2014.0,1.0,2015-03,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",Apr,233.381,4,2015-04-01,233.064,0.0013592172659331,CA,CA,California,9.0,2014.0,1.0,2015-04,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",May,233.981,5,2015-05-01,233.381,0.0025676042537883,CA,CA,California,9.0,2014.0,1.0,2015-05,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",Jun,233.832,6,2015-06-01,233.981,-0.0006370066887342,CA,CA,California,9.0,2014.0,1.0,2015-06,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",Jul,234.295,7,2015-07-01,233.832,0.0019780963327109,CA,CA,California,9.0,2014.0,1.0,2015-07,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",Aug,234.608,8,2015-08-01,234.295,0.0013350311108633,CA,CA,California,9.0,2014.0,1.0,2015-08,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",Sep,235.732,9,2015-09-01,234.608,0.0047795302960071,CA,CA,California,9.0,2014.0,1.0,2015-09,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",Oct,236.232,10,2015-10-01,235.732,0.0021188064642894,CA,CA,California,9.0,2014.0,1.0,2015-10,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",Nov,237.921,11,2015-11-01,236.232,0.0071243128014684,CA,CA,California,9.0,2014.0,1.0,2015-11,True,True
+2015,"Los Angeles-Long Beach-Anaheim, CA",Dec,238.404,12,2015-12-01,237.921,0.0020280277774382,CA,CA,California,9.0,2014.0,1.0,2015-12,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",Jan,240.923,1,2016-01-01,238.404,0.0105106667903767,CA,CA,California,10.0,2014.0,2.0,2016-01,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",Feb,242.695,2,2016-02-01,240.923,0.0073281305903174,CA,CA,California,10.0,2014.0,2.0,2016-02,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",Mar,242.309,3,2016-03-01,242.695,-0.0015917397856455,CA,CA,California,10.0,2014.0,2.0,2016-03,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",Apr,242.399,4,2016-04-01,242.309,0.0003713576051334,CA,CA,California,10.0,2014.0,2.0,2016-04,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",May,242.937,5,2016-05-01,242.399,0.0022170216936885,CA,CA,California,10.0,2014.0,2.0,2016-05,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",Jun,243.144,6,2016-06-01,242.937,0.0008517099516884,CA,CA,California,10.0,2014.0,2.0,2016-06,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",Jul,243.944,7,2016-07-01,243.144,0.003284830335958,CA,CA,California,10.0,2014.0,2.0,2016-07,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",Aug,243.992,8,2016-08-01,243.944,0.0001967471150106,CA,CA,California,10.0,2014.0,2.0,2016-08,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",Sep,244.226,9,2016-09-01,243.992,0.0009585882450799,CA,CA,California,10.0,2014.0,2.0,2016-09,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",Oct,244.766,10,2016-10-01,244.226,0.0022086259877927,CA,CA,California,10.0,2014.0,2.0,2016-10,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",Nov,244.783,11,2016-11-01,244.766,6.945167902205895e-05,CA,CA,California,10.0,2014.0,2.0,2016-11,True,True
+2016,"Los Angeles-Long Beach-Anaheim, CA",Dec,246.083,12,2016-12-01,244.783,0.0052967736179656,CA,CA,California,10.0,2014.0,2.0,2016-12,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",Jan,247.162,1,2017-01-01,246.083,0.0043751146839836,CA,CA,California,10.0,2014.0,3.0,2017-01,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",Feb,249.263,2,2017-02-01,247.162,0.0084645718669555,CA,CA,California,10.0,2014.0,3.0,2017-02,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",Mar,249.274,3,2017-03-01,249.263,4.41291218180595e-05,CA,CA,California,10.0,2014.0,3.0,2017-03,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",Apr,251.573,4,2017-04-01,249.274,0.0091805127991912,CA,CA,California,10.0,2014.0,3.0,2017-04,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",May,252.373,5,2017-05-01,251.573,0.0031749460141314,CA,CA,California,10.0,2014.0,3.0,2017-05,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",Jun,252.4,6,2017-06-01,252.373,0.0001069787806633,CA,CA,California,10.0,2014.0,3.0,2017-06,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",Jul,254.81,7,2017-07-01,252.4,0.0095030387286447,CA,CA,California,10.0,2014.0,3.0,2017-07,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",Aug,255.075,8,2017-08-01,254.81,0.0010394501656652,CA,CA,California,10.0,2014.0,3.0,2017-08,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",Sep,255.15,9,2017-09-01,255.075,0.0002939879486119,CA,CA,California,10.0,2014.0,3.0,2017-09,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",Oct,255.903,10,2017-10-01,255.15,0.0029468589164709,CA,CA,California,10.0,2014.0,3.0,2017-10,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",Nov,256.297,11,2017-11-01,255.903,0.0015384618419052,CA,CA,California,10.0,2014.0,3.0,2017-11,True,True
+2017,"Los Angeles-Long Beach-Anaheim, CA",Dec,256.623,12,2017-12-01,256.297,0.001271153567405,CA,CA,California,10.0,2014.0,3.0,2017-12,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",Jan,257.892,1,2018-01-01,256.623,0.0049328107953074,CA,CA,California,11.0,2014.0,4.0,2018-01,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",Feb,258.638,2,2018-02-01,257.892,0.0028885080002565,CA,CA,California,11.0,2014.0,4.0,2018-02,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",Mar,259.111,3,2018-03-01,258.638,0.001827140686279,CA,CA,California,11.0,2014.0,4.0,2018-03,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",Apr,260.662,4,2018-04-01,259.111,0.0059680075860404,CA,CA,California,11.0,2014.0,4.0,2018-04,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",May,260.832,5,2018-05-01,260.662,0.0006519730084013,CA,CA,California,11.0,2014.0,4.0,2018-05,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",Jun,261.902,6,2018-06-01,260.832,0.0040938660749434,CA,CA,California,11.0,2014.0,4.0,2018-06,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",Jul,262.209,7,2018-07-01,261.902,0.0011715076963136,CA,CA,California,11.0,2014.0,4.0,2018-07,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",Aug,262.795,8,2018-08-01,262.209,0.0022323648709674,CA,CA,California,11.0,2014.0,4.0,2018-08,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",Sep,263.212,9,2018-09-01,262.795,0.0015855305627425,CA,CA,California,11.0,2014.0,4.0,2018-09,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",Oct,263.691,10,2018-10-01,263.212,0.0018181719669634,CA,CA,California,11.0,2014.0,4.0,2018-10,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",Nov,267.031,11,2018-11-01,263.691,0.0125867934455374,CA,CA,California,11.0,2014.0,4.0,2018-11,True,True
+2018,"Los Angeles-Long Beach-Anaheim, CA",Dec,267.322,12,2018-12-01,267.031,0.0010891677552757,CA,CA,California,11.0,2014.0,4.0,2018-12,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",Jan,270.248,1,2019-01-01,267.322,0.0108861316521009,CA,CA,California,12.0,2014.0,5.0,2019-01,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",Feb,270.343,2,2019-02-01,270.248,0.0003514671941564,CA,CA,California,12.0,2014.0,5.0,2019-02,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",Mar,270.937,3,2019-03-01,270.343,0.0021947983980501,CA,CA,California,12.0,2014.0,5.0,2019-03,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",Apr,273.686,4,2019-04-01,270.937,0.0100951423141433,CA,CA,California,12.0,2014.0,5.0,2019-04,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",May,274.293,5,2019-05-01,273.686,0.0022154142704957,CA,CA,California,12.0,2014.0,5.0,2019-05,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",Jun,274.377,6,2019-06-01,274.293,0.0003061949829818,CA,CA,California,12.0,2014.0,5.0,2019-06,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",Jul,275.796,7,2019-07-01,274.377,0.0051583888940749,CA,CA,California,12.0,2014.0,5.0,2019-07,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",Aug,276.171,8,2019-08-01,275.796,0.0013587770924567,CA,CA,California,12.0,2014.0,5.0,2019-08,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",Sep,278.875,9,2019-09-01,276.171,0.0097434136694456,CA,CA,California,12.0,2014.0,5.0,2019-09,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",Oct,279.4,10,2019-10-01,278.875,0.001880794070165,CA,CA,California,12.0,2014.0,5.0,2019-10,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",Nov,279.237,11,2019-11-01,279.4,-0.0005835632248691,CA,CA,California,12.0,2014.0,5.0,2019-11,True,True
+2019,"Los Angeles-Long Beach-Anaheim, CA",Dec,279.297,12,2019-12-01,279.237,0.0002148481568919,CA,CA,California,12.0,2014.0,5.0,2019-12,True,True
+2010,"New York-Newark-Jersey City, NY-NJ-PA",Feb,235.622,2,2010-02-01,235.985,-0.0015394176578658,NY-NJ-PA,NY,New York,7.25,2014.0,-4.0,2010-02,True,False
+2010,"New York-Newark-Jersey City, NY-NJ-PA",Mar,235.836,3,2010-03-01,235.622,0.0009078221801184,NY-NJ-PA,NY,New York,7.25,2014.0,-4.0,2010-03,True,False
+2010,"New York-Newark-Jersey City, NY-NJ-PA",Apr,235.728,4,2010-04-01,235.836,-0.0004580502408506,NY-NJ-PA,NY,New York,7.25,2014.0,-4.0,2010-04,True,False
+2010,"New York-Newark-Jersey City, NY-NJ-PA",May,235.834,5,2010-05-01,235.728,0.0004495697354123,NY-NJ-PA,NY,New York,7.25,2014.0,-4.0,2010-05,True,False
+2010,"New York-Newark-Jersey City, NY-NJ-PA",Jun,236.572,6,2010-06-01,235.834,0.0031244336455005,NY-NJ-PA,NY,New York,7.25,2014.0,-4.0,2010-06,True,False
+2010,"New York-Newark-Jersey City, NY-NJ-PA",Jul,236.842,7,2010-07-01,236.572,0.0011406508015161,NY-NJ-PA,NY,New York,7.25,2014.0,-4.0,2010-07,True,False
+2010,"New York-Newark-Jersey City, NY-NJ-PA",Aug,237.2,8,2010-08-01,236.842,0.0015104149761429,NY-NJ-PA,NY,New York,7.25,2014.0,-4.0,2010-08,True,False
+2010,"New York-Newark-Jersey City, NY-NJ-PA",Sep,237.943,9,2010-09-01,237.2,0.0031274820658859,NY-NJ-PA,NY,New York,7.25,2014.0,-4.0,2010-09,True,False
+2010,"New York-Newark-Jersey City, NY-NJ-PA",Oct,238.071,10,2010-10-01,237.943,0.0005377993213864,NY-NJ-PA,NY,New York,7.25,2014.0,-4.0,2010-10,True,False
+2010,"New York-Newark-Jersey City, NY-NJ-PA",Nov,237.507,11,2010-11-01,238.071,-0.0023718517862771,NY-NJ-PA,NY,New York,7.25,2014.0,-4.0,2010-11,True,False
+2010,"New York-Newark-Jersey City, NY-NJ-PA",Dec,238.159,12,2010-12-01,237.507,0.0027414211162293,NY-NJ-PA,NY,New York,7.25,2014.0,-4.0,2010-12,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",Jan,238.689,1,2011-01-01,238.159,0.0022229314928283,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-01,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",Feb,239.503,2,2011-02-01,238.689,0.0034044935349291,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-02,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",Mar,239.802,3,2011-03-01,239.503,0.0012476399736511,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-03,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",Apr,241.003,4,2011-04-01,239.802,0.0049957987037538,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-04,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",May,241.751,5,2011-05-01,241.003,0.0030988892835441,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-05,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",Jun,243.078,6,2011-06-01,241.751,0.0054741086598522,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-06,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",Jul,243.772,7,2011-07-01,243.078,0.0028509827259943,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-07,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",Aug,244.417,8,2011-08-01,243.772,0.0026424207645119,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-08,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",Sep,244.746,9,2011-09-01,244.417,0.0013451550898535,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-09,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",Oct,245.045,10,2011-10-01,244.746,0.0012209290784941,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-10,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",Nov,244.831,11,2011-11-01,245.045,-0.0008736905405157,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-11,True,False
+2011,"New York-Newark-Jersey City, NY-NJ-PA",Dec,245.155,12,2011-12-01,244.831,0.0013224869576777,NY-NJ-PA,NY,New York,7.25,2014.0,-3.0,2011-12,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",Jan,247.043,1,2012-01-01,245.155,0.0076717469796898,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-01,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",Feb,247.169,2,2012-02-01,247.043,0.0005099026439259,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-02,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",Mar,247.632,3,2012-03-01,247.169,0.0018714599814178,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-03,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",Apr,248.345,4,2012-04-01,247.632,0.0028751353032987,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-04,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",May,248.953,5,2012-05-01,248.345,0.002445215154454,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-05,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",Jun,249.357,6,2012-06-01,248.953,0.0016214809597094,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-06,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",Jul,250.052,7,2012-07-01,249.357,0.0027832916453798,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-07,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",Aug,250.857,8,2012-08-01,250.052,0.003214159430259,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-08,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",Sep,251.001,9,2012-09-01,250.857,0.0005738675240873,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-09,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",Oct,251.262,10,2012-10-01,251.001,0.0010392962391936,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-10,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",Nov,251.385,11,2012-11-01,251.262,0.0004894090781606,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-11,True,False
+2012,"New York-Newark-Jersey City, NY-NJ-PA",Dec,250.607,12,2012-12-01,251.385,-0.0030996534722023,NY-NJ-PA,NY,New York,7.25,2014.0,-2.0,2012-12,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",Jan,251.029,1,2013-01-01,250.607,0.0016824952736618,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-01,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",Feb,251.087,2,2013-02-01,251.029,0.0002310223145967,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-02,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",Mar,251.418,3,2013-03-01,251.087,0.0013174000174007,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-03,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",Apr,252.502,4,2013-04-01,251.418,0.0043022768377207,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-04,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",May,252.233,5,2013-05-01,252.502,-0.0010659059723172,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-05,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",Jun,252.848,6,2013-06-01,252.233,0.0024352541629406,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-06,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",Jul,253.232,7,2013-07-01,252.848,0.0015175469241794,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-07,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",Aug,253.645,8,2013-08-01,253.232,0.001629587025631,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-08,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",Sep,252.886,9,2013-09-01,253.645,-0.002996857321893,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-09,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",Oct,252.03,10,2013-10-01,252.886,-0.0033906662497997,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-10,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",Nov,253.466,11,2013-11-01,252.03,0.0056815637032059,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-11,True,False
+2013,"New York-Newark-Jersey City, NY-NJ-PA",Dec,253.684,12,2013-12-01,253.466,0.0008597062542712,NY-NJ-PA,NY,New York,7.25,2014.0,-1.0,2013-12,True,False
+2014,"New York-Newark-Jersey City, NY-NJ-PA",Jan,254.255,1,2014-01-01,253.684,0.0022483024163424,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-01,True,True
+2014,"New York-Newark-Jersey City, NY-NJ-PA",Feb,254.884,2,2014-02-01,254.255,0.0024708392796704,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-02,True,True
+2014,"New York-Newark-Jersey City, NY-NJ-PA",Mar,255.034,3,2014-03-01,254.884,0.0005883299053053,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-03,True,True
+2014,"New York-Newark-Jersey City, NY-NJ-PA",Apr,255.141,4,2014-04-01,255.034,0.0004194639155929,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-04,True,True
+2014,"New York-Newark-Jersey City, NY-NJ-PA",May,255.279,5,2014-05-01,255.141,0.0005407311757474,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-05,True,True
+2014,"New York-Newark-Jersey City, NY-NJ-PA",Jun,255.908,6,2014-06-01,255.279,0.0024609401938908,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-06,True,True
+2014,"New York-Newark-Jersey City, NY-NJ-PA",Jul,259.4,7,2014-07-01,255.908,0.0135532669934512,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-07,True,True
+2014,"New York-Newark-Jersey City, NY-NJ-PA",Aug,259.709,8,2014-08-01,259.4,0.001190501557458,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-08,True,True
+2014,"New York-Newark-Jersey City, NY-NJ-PA",Sep,260.756,9,2014-09-01,259.709,0.0040233307228421,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-09,True,True
+2014,"New York-Newark-Jersey City, NY-NJ-PA",Oct,261.635,10,2014-10-01,260.756,0.0033652985199719,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-10,True,True
+2014,"New York-Newark-Jersey City, NY-NJ-PA",Nov,261.856,11,2014-11-01,261.635,0.000844331662356,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-11,True,True
+2014,"New York-Newark-Jersey City, NY-NJ-PA",Dec,261.767,12,2014-12-01,261.856,-0.0003399392343617,NY-NJ-PA,NY,New York,8.0,2014.0,0.0,2014-12,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",Jan,261.803,1,2015-01-01,261.767,0.0001375174286408,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-01,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",Feb,262.549,2,2015-02-01,261.803,0.0028454187390396,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-02,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",Mar,262.687,3,2015-03-01,262.549,0.0005254780829018,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-03,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",Apr,262.786,4,2015-04-01,262.687,0.0003768033797033,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-04,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",May,264.191,5,2015-05-01,262.786,0.0053323136649048,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-05,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",Jun,264.286,6,2015-06-01,264.191,0.0003595236917535,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-06,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",Jul,264.876,7,2015-07-01,264.286,0.0022299418495208,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-07,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",Aug,264.98,8,2015-08-01,264.876,0.0003925594929024,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-08,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",Sep,266.439,9,2015-09-01,264.98,0.0054909729077463,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-09,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",Oct,266.39,10,2015-10-01,266.439,-0.0001839239235783,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-10,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",Nov,267.327,11,2015-11-01,266.39,0.0035112277205611,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-11,True,True
+2015,"New York-Newark-Jersey City, NY-NJ-PA",Dec,267.39,12,2015-12-01,267.327,0.0002356386660293,NY-NJ-PA,NY,New York,8.75,2014.0,1.0,2015-12,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",Jan,269.68,1,2016-01-01,267.39,0.0085278041150695,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-01,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",Feb,270.223,2,2016-02-01,269.68,0.0020114731093645,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-02,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",Mar,271.062,3,2016-03-01,270.223,0.0031000329656771,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-03,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",Apr,272.192,4,2016-04-01,271.062,0.0041601226303216,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-04,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",May,272.376,5,2016-05-01,272.192,0.0006757650357789,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-05,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",Jun,272.814,6,2016-06-01,272.376,0.0016067796336454,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-06,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",Jul,274.078,7,2016-07-01,272.814,0.0046224931090712,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-07,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",Aug,274.357,8,2016-08-01,274.078,0.0010174406231113,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-08,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",Sep,275.078,9,2016-09-01,274.357,0.0026245157802433,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-09,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",Oct,276.025,10,2016-10-01,275.078,0.0034367475121817,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-10,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",Nov,276.552,11,2016-11-01,276.025,0.0019074270546219,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-11,True,True
+2016,"New York-Newark-Jersey City, NY-NJ-PA",Dec,276.672,12,2016-12-01,276.552,0.0004338206653438,NY-NJ-PA,NY,New York,9.0,2014.0,2.0,2016-12,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",Jan,277.261,1,2017-01-01,276.672,0.0021266117814908,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-01,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",Feb,276.661,2,2017-02-01,277.261,-0.0021663708415919,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-02,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",Mar,278.974,3,2017-03-01,276.661,0.0083256575296877,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-03,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",Apr,279.083,4,2017-04-01,278.974,0.0003906411043539,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-04,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",May,279.58,5,2017-05-01,279.083,0.0017792484238752,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-05,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",Jun,279.633,6,2017-06-01,279.58,0.0001895521032544,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-06,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",Jul,279.985,7,2017-07-01,279.633,0.0012580011594414,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-07,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",Aug,280.119,8,2017-08-01,279.985,0.0004784825766517,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-08,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",Sep,281.109,9,2017-09-01,280.119,0.0035279815933941,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-09,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",Oct,281.995,10,2017-10-01,281.109,0.0031468458087484,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-10,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",Nov,282.774,11,2017-11-01,281.995,0.0027586517462045,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-11,True,True
+2017,"New York-Newark-Jersey City, NY-NJ-PA",Dec,283.526,12,2017-12-01,282.774,0.0026558376903329,NY-NJ-PA,NY,New York,9.7,2014.0,3.0,2017-12,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",Jan,284.097,1,2018-01-01,283.526,0.002011899421288,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-01,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",Feb,284.932,2,2018-02-01,284.097,0.0029348261664532,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-02,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",Mar,285.765,3,2018-03-01,284.932,0.002919239426756,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-03,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",Apr,287.238,4,2018-04-01,285.765,0.0051413456638194,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-04,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",May,289.241,5,2018-05-01,287.238,0.0069491102379153,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-05,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",Jun,289.637,6,2018-06-01,289.241,0.0013681641443339,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-06,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",Jul,289.604,7,2018-07-01,289.637,-0.0001139422107057,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-07,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",Aug,289.699,8,2018-08-01,289.604,0.0003279803517388,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-08,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",Sep,290.532,9,2018-09-01,289.699,0.0028712722080861,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-09,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",Oct,290.286,10,2018-10-01,290.532,-0.0008470812361522,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-10,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",Nov,290.423,11,2018-11-01,290.286,0.0004718370217844,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-11,True,True
+2018,"New York-Newark-Jersey City, NY-NJ-PA",Dec,291.13,12,2018-12-01,290.423,0.0024314218938057,NY-NJ-PA,NY,New York,10.4,2014.0,4.0,2018-12,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",Jan,292.168,1,2019-01-01,291.13,0.003559076477881,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-01,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",Feb,293.474,2,2019-02-01,292.168,0.0044600700254981,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-02,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",Mar,293.993,3,2019-03-01,293.474,0.0017669082179079,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-03,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",Apr,294.575,4,2019-04-01,293.993,0.0019776820679835,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-04,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",May,295.465,5,2019-05-01,294.575,0.0030167469153727,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-05,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",Jun,296.138,6,2019-06-01,295.465,0.0022751753804861,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-06,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",Jul,296.627,7,2019-07-01,296.138,0.0016498953579509,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-07,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",Aug,298.723,8,2019-08-01,296.627,0.0070412653392608,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-08,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",Sep,298.868,9,2019-09-01,298.723,0.0004852817490412,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-09,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",Oct,298.679,10,2019-10-01,298.868,-0.0006325862444382,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-10,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",Nov,298.94,11,2019-11-01,298.679,0.0008734662605904,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-11,True,True
+2019,"New York-Newark-Jersey City, NY-NJ-PA",Dec,300.22,12,2019-12-01,298.94,0.0042726548743621,NY-NJ-PA,NY,New York,11.8,2014.0,5.0,2019-12,True,True
+2010,"San Francisco-Oakland-Hayward, CA",Apr,232.423,4,2010-04-01,231.788,0.0027358265791539,CA,CA,California,8.0,2014.0,-4.0,2010-04,True,False
+2010,"San Francisco-Oakland-Hayward, CA",Jun,230.71,6,2010-06-01,232.423,-0.0073974768010618,CA,CA,California,8.0,2014.0,-4.0,2010-06,True,False
+2010,"San Francisco-Oakland-Hayward, CA",Aug,233.368,8,2010-08-01,230.71,0.0114550961907076,CA,CA,California,8.0,2014.0,-4.0,2010-08,True,False
+2010,"San Francisco-Oakland-Hayward, CA",Oct,233.268,10,2010-10-01,233.368,-0.0004285996002488,CA,CA,California,8.0,2014.0,-4.0,2010-10,True,False
+2010,"San Francisco-Oakland-Hayward, CA",Dec,233.391,12,2010-12-01,233.268,0.0005271515296962,CA,CA,California,8.0,2014.0,-4.0,2010-12,True,False
+2011,"San Francisco-Oakland-Hayward, CA",Feb,235.262,2,2011-02-01,233.391,0.0079846280311661,CA,CA,California,8.0,2014.0,-3.0,2011-02,True,False
+2011,"San Francisco-Oakland-Hayward, CA",Apr,236.799,4,2011-04-01,235.262,0.0065118932991223,CA,CA,California,8.0,2014.0,-3.0,2011-04,True,False
+2011,"San Francisco-Oakland-Hayward, CA",Jun,236.944,6,2011-06-01,236.799,0.0006121462671861,CA,CA,California,8.0,2014.0,-3.0,2011-06,True,False
+2011,"San Francisco-Oakland-Hayward, CA",Aug,236.559,8,2011-08-01,236.944,-0.0016261780172159,CA,CA,California,8.0,2014.0,-3.0,2011-08,True,False
+2011,"San Francisco-Oakland-Hayward, CA",Oct,238.668,10,2011-10-01,236.559,0.0088758165911784,CA,CA,California,8.0,2014.0,-3.0,2011-10,True,False
+2011,"San Francisco-Oakland-Hayward, CA",Dec,240.533,12,2011-12-01,238.668,0.007783829400922,CA,CA,California,8.0,2014.0,-3.0,2011-12,True,False
+2012,"San Francisco-Oakland-Hayward, CA",Feb,240.642,2,2012-02-01,240.533,0.0004530576271184,CA,CA,California,8.0,2014.0,-2.0,2012-02,True,False
+2012,"San Francisco-Oakland-Hayward, CA",Apr,242.808,4,2012-04-01,240.642,0.0089606556745485,CA,CA,California,8.0,2014.0,-2.0,2012-04,True,False
+2012,"San Francisco-Oakland-Hayward, CA",Jun,244.954,6,2012-06-01,242.808,0.0087994302427922,CA,CA,California,8.0,2014.0,-2.0,2012-06,True,False
+2012,"San Francisco-Oakland-Hayward, CA",Aug,246.645,8,2012-08-01,244.954,0.0068796180198082,CA,CA,California,8.0,2014.0,-2.0,2012-08,True,False
+2012,"San Francisco-Oakland-Hayward, CA",Oct,246.747,10,2012-10-01,246.645,0.0004134643506708,CA,CA,California,8.0,2014.0,-2.0,2012-10,True,False
+2012,"San Francisco-Oakland-Hayward, CA",Dec,247.165,12,2012-12-01,246.747,0.0016926096138378,CA,CA,California,8.0,2014.0,-2.0,2012-12,True,False
+2013,"San Francisco-Oakland-Hayward, CA",Feb,249.648,2,2013-02-01,247.165,0.0099957959000187,CA,CA,California,8.0,2014.0,-1.0,2013-02,True,False
+2013,"San Francisco-Oakland-Hayward, CA",Apr,255.447,4,2013-04-01,249.648,0.0229630260278099,CA,CA,California,8.0,2014.0,-1.0,2013-04,True,False
+2013,"San Francisco-Oakland-Hayward, CA",Jun,256.223,6,2013-06-01,255.447,0.0030332073209518,CA,CA,California,8.0,2014.0,-1.0,2013-06,True,False
+2013,"San Francisco-Oakland-Hayward, CA",Aug,256.593,8,2013-08-01,256.223,0.0014430129489086,CA,CA,California,8.0,2014.0,-1.0,2013-08,True,False
+2013,"San Francisco-Oakland-Hayward, CA",Oct,256.917,10,2013-10-01,256.593,0.0012619035383725,CA,CA,California,8.0,2014.0,-1.0,2013-10,True,False
+2013,"San Francisco-Oakland-Hayward, CA",Dec,257.813,12,2013-12-01,256.917,0.0034814403861895,CA,CA,California,8.0,2014.0,-1.0,2013-12,True,False
+2014,"San Francisco-Oakland-Hayward, CA",Feb,259.13,2,2014-02-01,257.813,0.0050953503554298,CA,CA,California,9.0,2014.0,0.0,2014-02,True,True
+2014,"San Francisco-Oakland-Hayward, CA",Apr,260.058,4,2014-04-01,259.13,0.0035748167841589,CA,CA,California,9.0,2014.0,0.0,2014-04,True,True
+2014,"San Francisco-Oakland-Hayward, CA",Jun,260.591,6,2014-06-01,260.058,0.0020474453468501,CA,CA,California,9.0,2014.0,0.0,2014-06,True,True
+2014,"San Francisco-Oakland-Hayward, CA",Aug,262.111,8,2014-08-01,260.591,0.0058159497554317,CA,CA,California,9.0,2014.0,0.0,2014-08,True,True
+2014,"San Francisco-Oakland-Hayward, CA",Oct,262.998,10,2014-10-01,262.111,0.0033783494231824,CA,CA,California,9.0,2014.0,0.0,2014-10,True,True
+2014,"San Francisco-Oakland-Hayward, CA",Dec,264.326,12,2014-12-01,262.998,0.0050367622467346,CA,CA,California,9.0,2014.0,0.0,2014-12,True,True
+2015,"San Francisco-Oakland-Hayward, CA",Feb,266.605,2,2015-02-01,264.326,0.0085849724245665,CA,CA,California,9.0,2014.0,1.0,2015-02,True,True
+2015,"San Francisco-Oakland-Hayward, CA",Apr,269.553,4,2015-04-01,266.605,0.0109968692388751,CA,CA,California,9.0,2014.0,1.0,2015-04,True,True
+2015,"San Francisco-Oakland-Hayward, CA",Jun,272.482,6,2015-06-01,269.553,0.0108075253794082,CA,CA,California,9.0,2014.0,1.0,2015-06,True,True
+2015,"San Francisco-Oakland-Hayward, CA",Aug,275.11,8,2015-08-01,272.482,0.0095984608122012,CA,CA,California,9.0,2014.0,1.0,2015-08,True,True
+2015,"San Francisco-Oakland-Hayward, CA",Oct,275.402,10,2015-10-01,275.11,0.0010608307444117,CA,CA,California,9.0,2014.0,1.0,2015-10,True,True
+2015,"San Francisco-Oakland-Hayward, CA",Dec,279.265,12,2015-12-01,275.402,0.0139293033832474,CA,CA,California,9.0,2014.0,1.0,2015-12,True,True
+2016,"San Francisco-Oakland-Hayward, CA",Feb,279.472,2,2016-02-01,279.265,0.0007409568704792,CA,CA,California,10.0,2014.0,2.0,2016-02,True,True
+2016,"San Francisco-Oakland-Hayward, CA",Apr,281.228,4,2016-04-01,279.472,0.0062636195508538,CA,CA,California,10.0,2014.0,2.0,2016-04,True,True
+2016,"San Francisco-Oakland-Hayward, CA",Jun,283.786,6,2016-06-01,281.228,0.0090547047578146,CA,CA,California,10.0,2014.0,2.0,2016-06,True,True
+2016,"San Francisco-Oakland-Hayward, CA",Aug,286.275,8,2016-08-01,283.786,0.008732454304698,CA,CA,California,10.0,2014.0,2.0,2016-08,True,True
+2016,"San Francisco-Oakland-Hayward, CA",Oct,287.099,10,2016-10-01,286.275,0.0028742167146171,CA,CA,California,10.0,2014.0,2.0,2016-10,True,True
+2016,"San Francisco-Oakland-Hayward, CA",Dec,287.887,12,2016-12-01,287.099,0.0027409380170535,CA,CA,California,10.0,2014.0,2.0,2016-12,True,True
+2017,"San Francisco-Oakland-Hayward, CA",Feb,289.007,2,2017-02-01,287.887,0.0038828672413107,CA,CA,California,10.0,2014.0,3.0,2017-02,True,True
+2017,"San Francisco-Oakland-Hayward, CA",Apr,290.329,4,2017-04-01,289.007,0.0045638534274896,CA,CA,California,10.0,2014.0,3.0,2017-04,True,True
+2017,"San Francisco-Oakland-Hayward, CA",Jun,291.227,6,2017-06-01,290.329,0.0030882691046629,CA,CA,California,10.0,2014.0,3.0,2017-06,True,True
+2017,"San Francisco-Oakland-Hayward, CA",Aug,294.114,8,2017-08-01,291.227,0.0098644154786029,CA,CA,California,10.0,2014.0,3.0,2017-08,True,True
+2017,"San Francisco-Oakland-Hayward, CA",Oct,293.219,10,2017-10-01,294.114,-0.0030476771874043,CA,CA,California,10.0,2014.0,3.0,2017-10,True,True
+2017,"San Francisco-Oakland-Hayward, CA",Dec,293.807,12,2017-12-01,293.219,0.0020033190920027,CA,CA,California,10.0,2014.0,3.0,2017-12,True,True
+2018,"San Francisco-Oakland-Hayward, CA",Feb,298.714,2,2018-02-01,293.807,0.0165635047049708,CA,CA,California,11.0,2014.0,4.0,2018-02,True,True
+2018,"San Francisco-Oakland-Hayward, CA",Apr,301.409,4,2018-04-01,298.714,0.0089815525041636,CA,CA,California,11.0,2014.0,4.0,2018-04,True,True
+2018,"San Francisco-Oakland-Hayward, CA",Jun,302.712,6,2018-06-01,301.409,0.0043137120561285,CA,CA,California,11.0,2014.0,4.0,2018-06,True,True
+2018,"San Francisco-Oakland-Hayward, CA",Aug,310.797,8,2018-08-01,302.712,0.0263581074842527,CA,CA,California,11.0,2014.0,4.0,2018-08,True,True
+2018,"San Francisco-Oakland-Hayward, CA",Oct,312.003,10,2018-10-01,310.797,0.0038728372106158,CA,CA,California,11.0,2014.0,4.0,2018-10,True,True
+2018,"San Francisco-Oakland-Hayward, CA",Dec,314.197,12,2018-12-01,312.003,0.0070073745695058,CA,CA,California,11.0,2014.0,4.0,2018-12,True,True
+2019,"San Francisco-Oakland-Hayward, CA",Feb,318.676,2,2019-02-01,314.197,0.0141547349399386,CA,CA,California,12.0,2014.0,5.0,2019-02,True,True
+2019,"San Francisco-Oakland-Hayward, CA",Apr,324.339,4,2019-04-01,318.676,0.0176143524448475,CA,CA,California,12.0,2014.0,5.0,2019-04,True,True
+2019,"San Francisco-Oakland-Hayward, CA",Jun,325.183,6,2019-06-01,324.339,0.0025988356823249,CA,CA,California,12.0,2014.0,5.0,2019-06,True,True
+2019,"San Francisco-Oakland-Hayward, CA",Aug,329.247,8,2019-08-01,325.183,0.0124201281800804,CA,CA,California,12.0,2014.0,5.0,2019-08,True,True
+2019,"San Francisco-Oakland-Hayward, CA",Oct,331.348,10,2019-10-01,329.247,0.006360953637766,CA,CA,California,12.0,2014.0,5.0,2019-10,True,True
+2019,"San Francisco-Oakland-Hayward, CA",Dec,329.746,12,2019-12-01,331.348,-0.004846521480303,CA,CA,California,12.0,2014.0,5.0,2019-12,True,True
+2010,"Seattle-Tacoma-Bellevue, WA",Apr,237.975,4,2010-04-01,237.328,0.0027224755561121,WA,WA,Washington,8.55,2011.0,-1.0,2010-04,True,False
+2010,"Seattle-Tacoma-Bellevue, WA",Jun,238.636,6,2010-06-01,237.975,0.0027737522792996,WA,WA,Washington,8.55,2011.0,-1.0,2010-06,True,False
+2010,"Seattle-Tacoma-Bellevue, WA",Aug,238.634,8,2010-08-01,238.636,-8.381000272450478e-06,WA,WA,Washington,8.55,2011.0,-1.0,2010-08,True,False
+2010,"Seattle-Tacoma-Bellevue, WA",Oct,245.655,10,2010-10-01,238.634,0.0289971151535439,WA,WA,Washington,8.55,2011.0,-1.0,2010-10,True,False
+2010,"Seattle-Tacoma-Bellevue, WA",Dec,246.445,12,2010-12-01,245.655,0.0032107322847494,WA,WA,Washington,8.55,2011.0,-1.0,2010-12,True,False
+2011,"Seattle-Tacoma-Bellevue, WA",Feb,247.49,2,2011-02-01,246.445,0.0042313322973859,WA,WA,Washington,8.67,2011.0,0.0,2011-02,True,True
+2011,"Seattle-Tacoma-Bellevue, WA",Apr,249.518,4,2011-04-01,247.49,0.0081608797258008,WA,WA,Washington,8.67,2011.0,0.0,2011-04,True,True
+2011,"Seattle-Tacoma-Bellevue, WA",Jun,251.522,6,2011-06-01,249.518,0.0079994039852948,WA,WA,Washington,8.67,2011.0,0.0,2011-06,True,True
+2011,"Seattle-Tacoma-Bellevue, WA",Aug,251.732,8,2011-08-01,251.522,0.0008345686758133,WA,WA,Washington,8.67,2011.0,0.0,2011-08,True,True
+2011,"Seattle-Tacoma-Bellevue, WA",Oct,255.809,10,2011-10-01,251.732,0.0160660427241197,WA,WA,Washington,8.67,2011.0,0.0,2011-10,True,True
+2011,"Seattle-Tacoma-Bellevue, WA",Dec,256.447,12,2011-12-01,255.809,0.0024909433169675,WA,WA,Washington,8.67,2011.0,0.0,2011-12,True,True
+2012,"Seattle-Tacoma-Bellevue, WA",Feb,256.654,2,2012-02-01,256.447,0.0008068587324139,WA,WA,Washington,9.04,2011.0,1.0,2012-02,True,True
+2012,"Seattle-Tacoma-Bellevue, WA",Apr,257.618,4,2012-04-01,256.654,0.0037489932529117,WA,WA,Washington,9.04,2011.0,1.0,2012-04,True,True
+2012,"Seattle-Tacoma-Bellevue, WA",Jun,260.286,6,2012-06-01,257.618,0.0103031588934312,WA,WA,Washington,9.04,2011.0,1.0,2012-06,True,True
+2012,"Seattle-Tacoma-Bellevue, WA",Aug,260.923,8,2012-08-01,260.286,0.0024443181800641,WA,WA,Washington,9.04,2011.0,1.0,2012-08,True,True
+2012,"Seattle-Tacoma-Bellevue, WA",Oct,260.897,10,2012-10-01,260.923,-9.965122081023736e-05,WA,WA,Washington,9.04,2011.0,1.0,2012-10,True,True
+2012,"Seattle-Tacoma-Bellevue, WA",Dec,262.843,12,2012-12-01,260.897,0.0074312023343034,WA,WA,Washington,9.04,2011.0,1.0,2012-12,True,True
+2013,"Seattle-Tacoma-Bellevue, WA",Feb,263.777,2,2013-02-01,262.843,0.0035471534667195,WA,WA,Washington,9.19,2011.0,2.0,2013-02,True,True
+2013,"Seattle-Tacoma-Bellevue, WA",Apr,265.055,4,2013-04-01,263.777,0.0048333024019937,WA,WA,Washington,9.19,2011.0,2.0,2013-04,True,True
+2013,"Seattle-Tacoma-Bellevue, WA",Jun,266.709,6,2013-06-01,265.055,0.0062208247792705,WA,WA,Washington,9.19,2011.0,2.0,2013-06,True,True
+2013,"Seattle-Tacoma-Bellevue, WA",Aug,267.48,8,2013-08-01,266.709,0.0028866207854081,WA,WA,Washington,9.19,2011.0,2.0,2013-08,True,True
+2013,"Seattle-Tacoma-Bellevue, WA",Oct,268.183,10,2013-10-01,267.48,0.0026247861196679,WA,WA,Washington,9.19,2011.0,2.0,2013-10,True,True
+2013,"Seattle-Tacoma-Bellevue, WA",Dec,269.397,12,2013-12-01,268.183,0.0045165447513522,WA,WA,Washington,9.19,2011.0,2.0,2013-12,True,True
+2014,"Seattle-Tacoma-Bellevue, WA",Feb,269.927,2,2014-02-01,269.397,0.0019654240145481,WA,WA,Washington,9.32,2011.0,3.0,2014-02,True,True
+2014,"Seattle-Tacoma-Bellevue, WA",Apr,270.601,4,2014-04-01,269.927,0.0024938591500127,WA,WA,Washington,9.32,2011.0,3.0,2014-04,True,True
+2014,"Seattle-Tacoma-Bellevue, WA",Jun,271.234,6,2014-06-01,270.601,0.0023365057184419,WA,WA,Washington,9.32,2011.0,3.0,2014-06,True,True
+2014,"Seattle-Tacoma-Bellevue, WA",Aug,271.967,8,2014-08-01,271.234,0.0026988184664897,WA,WA,Washington,9.32,2011.0,3.0,2014-08,True,True
+2014,"Seattle-Tacoma-Bellevue, WA",Oct,274.364,10,2014-10-01,271.967,0.0087749565033012,WA,WA,Washington,9.32,2011.0,3.0,2014-10,True,True
+2014,"Seattle-Tacoma-Bellevue, WA",Dec,275.267,12,2014-12-01,274.364,0.0032858438205147,WA,WA,Washington,9.32,2011.0,3.0,2014-12,True,True
+2015,"Seattle-Tacoma-Bellevue, WA",Feb,275.368,2,2015-02-01,275.267,0.0003668491873307,WA,WA,Washington,9.47,2011.0,4.0,2015-02,True,True
+2015,"Seattle-Tacoma-Bellevue, WA",Apr,277.102,4,2015-04-01,275.368,0.0062772845364191,WA,WA,Washington,9.47,2011.0,4.0,2015-04,True,True
+2015,"Seattle-Tacoma-Bellevue, WA",Jun,279.419,6,2015-06-01,277.102,0.0083267779201925,WA,WA,Washington,9.47,2011.0,4.0,2015-06,True,True
+2015,"Seattle-Tacoma-Bellevue, WA",Aug,280.575,8,2015-08-01,279.419,0.0041286215282703,WA,WA,Washington,9.47,2011.0,4.0,2015-08,True,True
+2015,"Seattle-Tacoma-Bellevue, WA",Oct,281.38,10,2015-10-01,280.575,0.0028650000467473,WA,WA,Washington,9.47,2011.0,4.0,2015-10,True,True
+2015,"Seattle-Tacoma-Bellevue, WA",Dec,282.01,12,2015-12-01,281.38,0.0022364623532276,WA,WA,Washington,9.47,2011.0,4.0,2015-12,True,True
+2016,"Seattle-Tacoma-Bellevue, WA",Feb,283.488,2,2016-02-01,282.01,0.0052272629273266,WA,WA,Washington,9.47,2011.0,5.0,2016-02,True,True
+2016,"Seattle-Tacoma-Bellevue, WA",Apr,287.56,4,2016-04-01,283.488,0.0142617398860496,WA,WA,Washington,9.47,2011.0,5.0,2016-04,True,True
+2016,"Seattle-Tacoma-Bellevue, WA",Jun,288.625,6,2016-06-01,287.56,0.0036967335589883,WA,WA,Washington,9.47,2011.0,5.0,2016-06,True,True
+2016,"Seattle-Tacoma-Bellevue, WA",Aug,289.688,8,2016-08-01,288.625,0.0036762140818673,WA,WA,Washington,9.47,2011.0,5.0,2016-08,True,True
+2016,"Seattle-Tacoma-Bellevue, WA",Oct,291.499,10,2016-10-01,289.688,0.0062320934964033,WA,WA,Washington,9.47,2011.0,5.0,2016-10,True,True
+2016,"Seattle-Tacoma-Bellevue, WA",Dec,291.542,12,2016-12-01,291.499,0.000147502491516,WA,WA,Washington,9.47,2011.0,5.0,2016-12,True,True
+2017,"Seattle-Tacoma-Bellevue, WA",Feb,294.503,2,2017-02-01,291.542,0.0101051120525257,WA,WA,Washington,11.0,2011.0,6.0,2017-02,True,True
+2017,"Seattle-Tacoma-Bellevue, WA",Apr,296.316,4,2017-04-01,294.503,0.0061372626496449,WA,WA,Washington,11.0,2011.0,6.0,2017-04,True,True
+2017,"Seattle-Tacoma-Bellevue, WA",Jun,296.751,6,2017-06-01,296.316,0.0014669508774147,WA,WA,Washington,11.0,2011.0,6.0,2017-06,True,True
+2017,"Seattle-Tacoma-Bellevue, WA",Aug,297.775,8,2017-08-01,296.751,0.0034447644429329,WA,WA,Washington,11.0,2011.0,6.0,2017-08,True,True
+2017,"Seattle-Tacoma-Bellevue, WA",Oct,298.694,10,2017-10-01,297.775,0.0030814702094952,WA,WA,Washington,11.0,2011.0,6.0,2017-10,True,True
+2017,"Seattle-Tacoma-Bellevue, WA",Dec,299.88,12,2017-12-01,298.694,0.0039627566584012,WA,WA,Washington,11.0,2011.0,6.0,2017-12,True,True
+2018,"Seattle-Tacoma-Bellevue, WA",Feb,300.794,2,2018-02-01,299.88,0.0030432504333726,WA,WA,Washington,11.5,2011.0,7.0,2018-02,True,True
+2018,"Seattle-Tacoma-Bellevue, WA",Apr,305.828,4,2018-04-01,300.794,0.0165972073482283,WA,WA,Washington,11.5,2011.0,7.0,2018-04,True,True
+2018,"Seattle-Tacoma-Bellevue, WA",Jun,306.61,6,2018-06-01,305.828,0.0025537292754087,WA,WA,Washington,11.5,2011.0,7.0,2018-06,True,True
+2018,"Seattle-Tacoma-Bellevue, WA",Aug,307.213,8,2018-08-01,306.61,0.0019647363946102,WA,WA,Washington,11.5,2011.0,7.0,2018-08,True,True
+2018,"Seattle-Tacoma-Bellevue, WA",Oct,308.063,10,2018-10-01,307.213,0.0027629894250695,WA,WA,Washington,11.5,2011.0,7.0,2018-10,True,True
+2018,"Seattle-Tacoma-Bellevue, WA",Dec,309.137,12,2018-12-01,308.063,0.0034802368244593,WA,WA,Washington,11.5,2011.0,7.0,2018-12,True,True
+2019,"Seattle-Tacoma-Bellevue, WA",Feb,310.404,2,2019-02-01,309.137,0.0040901304879605,WA,WA,Washington,13.5,2011.0,8.0,2019-02,True,True
+2019,"Seattle-Tacoma-Bellevue, WA",Apr,311.597,4,2019-04-01,310.404,0.0038360113984197,WA,WA,Washington,13.5,2011.0,8.0,2019-04,True,True
+2019,"Seattle-Tacoma-Bellevue, WA",Jun,312.973,6,2019-06-01,311.597,0.0044062386161538,WA,WA,Washington,13.5,2011.0,8.0,2019-06,True,True
+2019,"Seattle-Tacoma-Bellevue, WA",Aug,318.528,8,2019-08-01,312.973,0.0175934583975445,WA,WA,Washington,13.5,2011.0,8.0,2019-08,True,True
+2019,"Seattle-Tacoma-Bellevue, WA",Oct,320.419,10,2019-10-01,318.528,0.0059191310737958,WA,WA,Washington,13.5,2011.0,8.0,2019-10,True,True
+2019,"Seattle-Tacoma-Bellevue, WA",Dec,321.504,12,2019-12-01,320.419,0.0033804709700193,WA,WA,Washington,13.5,2011.0,8.0,2019-12,True,True
